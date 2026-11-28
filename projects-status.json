@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T13:02:08.425Z",
+  "lastUpdated": "2026-11-28T22:47:40.382Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 61,
   "counts": {
@@ -44,35 +44,6 @@
       "lastSession": null
     },
     {
-      "name": "The5ers",
-      "humanName": "The5ers",
-      "tagline": "Ran Segal is interviewing for **Art Director** (studio lead) at **The5ers**, a prop trading firm in Ra'anana. This folder holds the interview prep and the current home assignment: …",
-      "longDescription": "Ran Segal is interviewing for **Art Director** (studio lead) at **The5ers**, a prop trading firm in Ra'anana. This folder holds the interview prep and the current home assignment: …",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#a87432",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-11-26T07:57:51.551Z",
-      "lastActivityHebrew": "שלשום",
-      "size": "982M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "aeb9a106-466b-4f12-91b6-638fa95727ae",
-        "lastActivity": "2026-11-26T07:57:51.551Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/impeccable/impeccable/4.5.2/skills/impeccable\n\nThi…"
-      }
-    },
-    {
       "name": "brand-system",
       "humanName": "brand-system",
       "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
@@ -85,8 +56,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-11-26T04:50:57.832Z",
-      "lastActivityHebrew": "שלשום",
+      "lastActivity": "2026-11-28T22:29:48.619Z",
+      "lastActivityHebrew": "לפני 17 דקות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -118,8 +89,37 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-11-26T04:50:57.832Z",
+        "lastActivity": "2026-11-28T22:29:48.619Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+      }
+    },
+    {
+      "name": "The5ers",
+      "humanName": "The5ers",
+      "tagline": "Ran Segal is interviewing for **Art Director** (studio lead) at **The5ers**, a prop trading firm in Ra'anana. This folder holds the interview prep and the current home assignment: …",
+      "longDescription": "Ran Segal is interviewing for **Art Director** (studio lead) at **The5ers**, a prop trading firm in Ra'anana. This folder holds the interview prep and the current home assignment: …",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#a87432",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-11-26T07:57:51.551Z",
+      "lastActivityHebrew": "שלשום",
+      "size": "982M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "aeb9a106-466b-4f12-91b6-638fa95727ae",
+        "lastActivity": "2026-11-26T07:57:51.551Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/impeccable/impeccable/4.5.2/skills/impeccable\n\nThi…"
       }
     },
     {
@@ -377,7 +377,7 @@
         "lastCommitRelative": "4 weeks ago",
         "lastCommitMessage": "Phone memory: lit painting and light map only cover the lamp pools, dark light map is a tint fill, no lit copies for areas without lamps: canvases 186 MB to 99 MB",
         "lastCommitDate": "2026-10-31 23:01:54 +0200",
-        "lastCommitHebrew": "לפני 3 שבועות",
+        "lastCommitHebrew": "לפני 0 חודשים",
         "isDirty": true,
         "changedFiles": 2
       },
