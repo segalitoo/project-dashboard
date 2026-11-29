@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-11-29T13:27:27.794Z",
+  "lastUpdated": "2026-11-29T16:27:52.183Z",
   "lastUpdatedHebrew": "הרגע",
-  "projectCount": 61,
+  "projectCount": 62,
   "counts": {
     "live": 1,
     "building": 3,
     "paused": 6,
     "archive": 24,
-    "idea": 27
+    "idea": 28
   },
   "projects": [
     {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-11-28T22:29:48.619Z",
-      "lastActivityHebrew": "לפני 14 שעות",
+      "lastActivityHebrew": "לפני 17 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -273,13 +273,13 @@
       "source": "both",
       "hasGit": true,
       "git": {
-        "branch": "main",
+        "branch": "focus-tracks",
         "lastCommitRelative": "6 weeks ago",
         "lastCommitMessage": "Restore the images the cleanup commit deleted but the site still loads",
         "lastCommitDate": "2026-10-20 22:52:42 +0300",
         "lastCommitHebrew": "לפני חודש",
-        "isDirty": false,
-        "changedFiles": 0
+        "isDirty": true,
+        "changedFiles": 29
       },
       "recentActions": [
         {
@@ -1721,6 +1721,31 @@
       "lastActivity": null,
       "lastActivityHebrew": "",
       "size": "8.4M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
+      "name": "Ryze",
+      "humanName": "Ryze",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#c9885f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "idea",
+      "subStatus": null,
+      "lastActivity": null,
+      "lastActivityHebrew": "",
+      "size": "0B",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
