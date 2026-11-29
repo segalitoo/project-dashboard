@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T16:27:52.183Z",
+  "lastUpdated": "2026-11-29T19:28:16.024Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-11-28T22:29:48.619Z",
-      "lastActivityHebrew": "לפני 17 שעות",
+      "lastActivityHebrew": "לפני 20 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -1745,7 +1745,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "0B",
+      "size": "14M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
