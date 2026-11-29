@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-11-29T19:28:16.024Z",
+  "lastUpdated": "2026-11-29T22:28:42.242Z",
   "lastUpdatedHebrew": "הרגע",
-  "projectCount": 62,
+  "projectCount": 61,
   "counts": {
     "live": 1,
     "building": 3,
-    "paused": 6,
+    "paused": 5,
     "archive": 24,
     "idea": 28
   },
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-11-28T22:29:48.619Z",
-      "lastActivityHebrew": "לפני 20 שעות",
+      "lastActivityHebrew": "לפני 23 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -349,56 +349,6 @@
         "sessionId": "85f7a10e-fa7e-4912-a3a6-7fee5e3f4a43",
         "lastActivity": "2026-11-10T10:38:50.042Z",
         "summary": "create 3 diverging entrance motion storyboards for how the main visual element on the right enters the page. once ready …"
-      }
-    },
-    {
-      "name": "special-ops",
-      "humanName": "special-ops",
-      "tagline": "An isometric stealth-tactics game for the browser, in the style of Commandos 1 (1998).",
-      "longDescription": "An isometric stealth-tactics game for the browser, in the style of Commandos 1 (1998).",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#5f7fa8",
-      "screenshot": null,
-      "stack": "TypeScript + Vite",
-      "status": "paused",
-      "subStatus": null,
-      "lastActivity": "2026-10-31T22:56:19.007Z",
-      "lastActivityHebrew": "לפני 0 חודשים",
-      "size": "1.1G",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/launch-window",
-      "source": "local",
-      "hasGit": true,
-      "git": {
-        "branch": "session/20-briefing",
-        "lastCommitRelative": "4 weeks ago",
-        "lastCommitMessage": "Phone memory: lit painting and light map only cover the lamp pools, dark light map is a tint fill, no lit copies for areas without lamps: canvases 186 MB to 99 MB",
-        "lastCommitDate": "2026-10-31 23:01:54 +0200",
-        "lastCommitHebrew": "לפני 0 חודשים",
-        "isDirty": true,
-        "changedFiles": 2
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Phone memory: lit painting and light map only cover the lamp pools, dark light map is a tint fill, no lit copies for areas without lamps: canvases 186 MB to 99 MB"
-        },
-        {
-          "type": "commit",
-          "text": "Sound (Phase 7): synthesised with WebAudio, no files: footsteps per surface, shots, siren, wind, blast, decoy, smoke, bark, takedown; placed by distance and pan from the view; Sound button mutes, remembered"
-        },
-        {
-          "type": "commit",
-          "text": "Guard and officer aim: rifle raised when they stand to shoot in combat, kick frame on each shot (Phase 5)"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "95762f9a-74b3-429c-9408-1054f1004f7c",
-        "lastActivity": "2026-10-31T22:56:19.007Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/Library/Application Support/Claude/local-agent-mode-sessions/skills-plug…"
       }
     },
     {
@@ -1745,7 +1695,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "14M",
+      "size": "1.8G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
