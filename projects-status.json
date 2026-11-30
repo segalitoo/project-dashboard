@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-11-30T10:30:28.953Z",
+  "lastUpdated": "2026-11-30T13:30:56.073Z",
   "lastUpdatedHebrew": "הרגע",
-  "projectCount": 62,
+  "projectCount": 63,
   "counts": {
     "live": 1,
-    "building": 2,
-    "paused": 6,
-    "archive": 24,
-    "idea": 29
+    "building": 4,
+    "paused": 3,
+    "archive": 25,
+    "idea": 30
   },
   "projects": [
     {
@@ -42,6 +42,95 @@
       },
       "recentActions": [],
       "lastSession": null
+    },
+    {
+      "name": "ran-portfolio",
+      "humanName": "פורטפוליו אישי",
+      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
+      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
+      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "notes": null,
+      "category": "Portfolio",
+      "accentColor": "#3a4a6b",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-11-30T13:16:42.000Z",
+      "lastActivityHebrew": "לפני 14 דקות",
+      "size": "623M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
+      "source": "both",
+      "hasGit": true,
+      "git": {
+        "branch": "font-recia",
+        "lastCommitRelative": "14 minutes ago",
+        "lastCommitMessage": "Portfolio: AI image studio card, shorter headlines, link previews",
+        "lastCommitDate": "2026-11-30 15:16:42 +0200",
+        "lastCommitHebrew": "לפני 14 דקות",
+        "isDirty": true,
+        "changedFiles": 31
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Portfolio: AI image studio card, shorter headlines, link previews"
+        },
+        {
+          "type": "commit",
+          "text": "Portfolio: four ?focus= views, new hero wall, shorter project pages"
+        },
+        {
+          "type": "commit",
+          "text": "Restore the images the cleanup commit deleted but the site still loads"
+        },
+        {
+          "type": "chat",
+          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
+          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
+        },
+        {
+          "type": "chat",
+          "text": "Continue from where you left off.",
+          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
+        "lastActivity": "2026-11-13T23:05:07.620Z",
+        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
+      }
+    },
+    {
+      "name": "Company",
+      "humanName": "Company",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#b85f5f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-11-30T13:08:02.001Z",
+      "lastActivityHebrew": "לפני 22 דקות",
+      "size": "510M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
+        "lastActivity": "2026-11-30T13:08:02.001Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
     },
     {
       "name": "brand-system",
@@ -120,35 +209,6 @@
         "sessionId": "aeb9a106-466b-4f12-91b6-638fa95727ae",
         "lastActivity": "2026-11-26T07:57:51.551Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/impeccable/impeccable/4.5.2/skills/impeccable\n\nThi…"
-      }
-    },
-    {
-      "name": "Company",
-      "humanName": "Company",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#b85f5f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "paused",
-      "subStatus": null,
-      "lastActivity": "2026-11-23T09:03:21.089Z",
-      "lastActivityHebrew": "השבוע",
-      "size": "510M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-11-23T09:03:21.089Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
     {
@@ -252,66 +312,6 @@
       }
     },
     {
-      "name": "ran-portfolio",
-      "humanName": "פורטפוליו אישי",
-      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
-      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
-      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
-      "notes": null,
-      "category": "Portfolio",
-      "accentColor": "#3a4a6b",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "paused",
-      "subStatus": null,
-      "lastActivity": "2026-11-13T23:05:07.620Z",
-      "lastActivityHebrew": "לפני 2 שבועות",
-      "size": "620M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "focus-tracks",
-        "lastCommitRelative": "6 weeks ago",
-        "lastCommitMessage": "Restore the images the cleanup commit deleted but the site still loads",
-        "lastCommitDate": "2026-10-20 22:52:42 +0300",
-        "lastCommitHebrew": "לפני חודש",
-        "isDirty": true,
-        "changedFiles": 43
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Restore the images the cleanup commit deleted but the site still loads"
-        },
-        {
-          "type": "commit",
-          "text": "Fix: only the card title text was ever clickable"
-        },
-        {
-          "type": "commit",
-          "text": "Fix: \"View project\" was the one dead spot on every card"
-        },
-        {
-          "type": "chat",
-          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
-          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
-        },
-        {
-          "type": "chat",
-          "text": "Continue from where you left off.",
-          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
-        "lastActivity": "2026-11-13T23:05:07.620Z",
-        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
-      }
-    },
-    {
       "name": "Newcore",
       "humanName": "Newcore",
       "tagline": "Unknown",
@@ -362,10 +362,10 @@
       "accentColor": "#5f9d7f",
       "screenshot": null,
       "stack": "Unknown",
-      "status": "paused",
+      "status": "archive",
       "subStatus": null,
       "lastActivity": "2026-10-31T12:12:52.308Z",
-      "lastActivityHebrew": "לפני 0 חודשים",
+      "lastActivityHebrew": "לפני חודש",
       "size": "1.2M",
       "isLive": false,
       "liveUrl": null,
@@ -377,7 +377,7 @@
         "lastCommitRelative": "4 weeks ago",
         "lastCommitMessage": "Fix review findings: model timeouts, subagent turns, cross-session hide/mute, stale owner takeover, fast session start, speech priority, Esc not an error",
         "lastCommitDate": "2026-10-31 14:09:35 +0200",
-        "lastCommitHebrew": "לפני 0 חודשים",
+        "lastCommitHebrew": "לפני חודש",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -1229,7 +1229,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "4 months ago",
+        "lastCommitRelative": "5 months ago",
         "lastCommitMessage": "Migrate attire step to Bria gen_fill with a real-face guarantee",
         "lastCommitDate": "2026-07-19 03:04:45 +0300",
         "lastCommitHebrew": "לפני כחצי שנה",
@@ -1946,6 +1946,31 @@
       "lastActivity": null,
       "lastActivityHebrew": "",
       "size": "480K",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
+      "name": "ran-portfolio-sources",
+      "humanName": "ran-portfolio-sources",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#8b3a8e",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "idea",
+      "subStatus": null,
+      "lastActivity": null,
+      "lastActivityHebrew": "",
+      "size": "9.6M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
