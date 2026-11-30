@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T13:30:56.073Z",
+  "lastUpdated": "2026-11-30T16:31:22.057Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 63,
   "counts": {
@@ -44,6 +44,35 @@
       "lastSession": null
     },
     {
+      "name": "Company",
+      "humanName": "Company",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#b85f5f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-11-30T16:27:53.905Z",
+      "lastActivityHebrew": "לפני 3 דקות",
+      "size": "510M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
+        "lastActivity": "2026-11-30T16:27:53.905Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
+    },
+    {
       "name": "ran-portfolio",
       "humanName": "פורטפוליו אישי",
       "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
@@ -56,8 +85,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-11-30T13:16:42.000Z",
-      "lastActivityHebrew": "לפני 14 דקות",
+      "lastActivity": "2026-11-30T14:15:19.000Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "623M",
       "isLive": false,
       "liveUrl": null,
@@ -65,15 +94,19 @@
       "source": "both",
       "hasGit": true,
       "git": {
-        "branch": "font-recia",
-        "lastCommitRelative": "14 minutes ago",
-        "lastCommitMessage": "Portfolio: AI image studio card, shorter headlines, link previews",
-        "lastCommitDate": "2026-11-30 15:16:42 +0200",
-        "lastCommitHebrew": "לפני 14 דקות",
-        "isDirty": true,
-        "changedFiles": 31
+        "branch": "main",
+        "lastCommitRelative": "2 hours ago",
+        "lastCommitMessage": "Portfolio: Recia headlines, cleaner Agent Blueprint crop",
+        "lastCommitDate": "2026-11-30 16:15:19 +0200",
+        "lastCommitHebrew": "לפני 2 שעות",
+        "isDirty": false,
+        "changedFiles": 0
       },
       "recentActions": [
+        {
+          "type": "commit",
+          "text": "Portfolio: Recia headlines, cleaner Agent Blueprint crop"
+        },
         {
           "type": "commit",
           "text": "Portfolio: AI image studio card, shorter headlines, link previews"
@@ -81,10 +114,6 @@
         {
           "type": "commit",
           "text": "Portfolio: four ?focus= views, new hero wall, shorter project pages"
-        },
-        {
-          "type": "commit",
-          "text": "Restore the images the cleanup commit deleted but the site still loads"
         },
         {
           "type": "chat",
@@ -101,35 +130,6 @@
         "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
         "lastActivity": "2026-11-13T23:05:07.620Z",
         "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
-      }
-    },
-    {
-      "name": "Company",
-      "humanName": "Company",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#b85f5f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-11-30T13:08:02.001Z",
-      "lastActivityHebrew": "לפני 22 דקות",
-      "size": "510M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-11-30T13:08:02.001Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
     {
