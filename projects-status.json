@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T19:31:55.786Z",
+  "lastUpdated": "2026-11-30T22:54:25.873Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 63,
   "counts": {
@@ -44,6 +44,66 @@
       "lastSession": null
     },
     {
+      "name": "ran-portfolio",
+      "humanName": "פורטפוליו אישי",
+      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
+      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
+      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "notes": null,
+      "category": "Portfolio",
+      "accentColor": "#3a4a6b",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-11-30T22:01:25.000Z",
+      "lastActivityHebrew": "לפני 52 דקות",
+      "size": "625M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
+      "source": "both",
+      "hasGit": true,
+      "git": {
+        "branch": "hero-drift",
+        "lastCommitRelative": "53 minutes ago",
+        "lastCommitMessage": "Hero drift: Addendum 4 (hero 440px from 1081px up, front frame widths 172/154/140/126)",
+        "lastCommitDate": "2026-12-01 00:01:25 +0200",
+        "lastCommitHebrew": "לפני 52 דקות",
+        "isDirty": false,
+        "changedFiles": 0
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Hero drift: Addendum 4 (hero 440px from 1081px up, front frame widths 172/154/140/126)"
+        },
+        {
+          "type": "commit",
+          "text": "Hero drift: Addendum 3 (z-index by depth, no near repeats, bands clear of nav, 200 ms spawn check)"
+        },
+        {
+          "type": "commit",
+          "text": "Hero drift: Addendum 2 (continuous band flow, WAAPI transform, softer left fade, 80px after hero on desktop)"
+        },
+        {
+          "type": "chat",
+          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
+          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
+        },
+        {
+          "type": "chat",
+          "text": "Continue from where you left off.",
+          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
+        "lastActivity": "2026-11-13T23:05:07.620Z",
+        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
+      }
+    },
+    {
       "name": "Company",
       "humanName": "Company",
       "tagline": "Unknown",
@@ -56,9 +116,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-11-30T18:34:48.823Z",
-      "lastActivityHebrew": "לפני 56 דקות",
-      "size": "510M",
+      "lastActivity": "2026-11-30T21:39:56.349Z",
+      "lastActivityHebrew": "לפני שעה",
+      "size": "513M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -68,7 +128,7 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-11-30T18:34:48.823Z",
+        "lastActivity": "2026-11-30T21:39:56.349Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
@@ -86,7 +146,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-11-30T18:27:42.944Z",
-      "lastActivityHebrew": "לפני שעה",
+      "lastActivityHebrew": "לפני 4 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -120,66 +180,6 @@
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
         "lastActivity": "2026-11-30T18:27:42.944Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
-      }
-    },
-    {
-      "name": "ran-portfolio",
-      "humanName": "פורטפוליו אישי",
-      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
-      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
-      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
-      "notes": null,
-      "category": "Portfolio",
-      "accentColor": "#3a4a6b",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-11-30T14:15:19.000Z",
-      "lastActivityHebrew": "לפני 5 שעות",
-      "size": "623M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "5 hours ago",
-        "lastCommitMessage": "Portfolio: Recia headlines, cleaner Agent Blueprint crop",
-        "lastCommitDate": "2026-11-30 16:15:19 +0200",
-        "lastCommitHebrew": "לפני 5 שעות",
-        "isDirty": false,
-        "changedFiles": 0
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Portfolio: Recia headlines, cleaner Agent Blueprint crop"
-        },
-        {
-          "type": "commit",
-          "text": "Portfolio: AI image studio card, shorter headlines, link previews"
-        },
-        {
-          "type": "commit",
-          "text": "Portfolio: four ?focus= views, new hero wall, shorter project pages"
-        },
-        {
-          "type": "chat",
-          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
-          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
-        },
-        {
-          "type": "chat",
-          "text": "Continue from where you left off.",
-          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
-        "lastActivity": "2026-11-13T23:05:07.620Z",
-        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
       }
     },
     {
@@ -698,7 +698,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "2 months ago",
+        "lastCommitRelative": "3 months ago",
         "lastCommitMessage": "Option 2: the page as the shop counter",
         "lastCommitDate": "2026-09-17 11:40:13 +0300",
         "lastCommitHebrew": "לפני 2 חודשים",
@@ -1870,7 +1870,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "744M",
+      "size": "771M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
