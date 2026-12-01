@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T11:28:21.140Z",
+  "lastUpdated": "2026-12-01T14:28:44.857Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 63,
   "counts": {
@@ -44,35 +44,6 @@
       "lastSession": null
     },
     {
-      "name": "Company",
-      "humanName": "Company",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#b85f5f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-01T09:26:24.870Z",
-      "lastActivityHebrew": "לפני 2 שעות",
-      "size": "522M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-01T09:26:24.870Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
-      }
-    },
-    {
       "name": "ran-portfolio",
       "humanName": "פורטפוליו אישי",
       "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
@@ -85,9 +56,9 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-01T09:11:26.000Z",
-      "lastActivityHebrew": "לפני 2 שעות",
-      "size": "626M",
+      "lastActivity": "2026-12-01T14:23:16.000Z",
+      "lastActivityHebrew": "לפני 5 דקות",
+      "size": "627M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": "https://github.com/segalitoo/ran-portfolio",
@@ -95,25 +66,25 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "2 hours ago",
-        "lastCommitMessage": "Hero drift: strongest frames open the field",
-        "lastCommitDate": "2026-12-01 11:11:26 +0200",
-        "lastCommitHebrew": "לפני 2 שעות",
+        "lastCommitRelative": "5 minutes ago",
+        "lastCommitMessage": "TradersMood home card: W2b (the show's website hero) replaces L1",
+        "lastCommitDate": "2026-12-01 16:23:16 +0200",
+        "lastCommitHebrew": "לפני 5 דקות",
         "isDirty": false,
         "changedFiles": 0
       },
       "recentActions": [
         {
           "type": "commit",
-          "text": "Hero drift: strongest frames open the field"
+          "text": "TradersMood home card: W2b (the show's website hero) replaces L1"
         },
         {
           "type": "commit",
-          "text": "Hero: Ran's name as the first line of the h1"
+          "text": "Hero drift: every item at its own pace by kind, taller phone strip (300px)"
         },
         {
           "type": "commit",
-          "text": "Hero drift: doodles thinner, grey, 85% size"
+          "text": "TradersMood home card: L1 image (presentation site first screen)"
         },
         {
           "type": "chat",
@@ -133,6 +104,35 @@
       }
     },
     {
+      "name": "Company",
+      "humanName": "Company",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#b85f5f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-01T14:19:33.928Z",
+      "lastActivityHebrew": "לפני 8 דקות",
+      "size": "526M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
+        "lastActivity": "2026-12-01T14:19:33.928Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
+    },
+    {
       "name": "brand-system",
       "humanName": "brand-system",
       "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
@@ -145,8 +145,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-11-30T18:27:42.944Z",
-      "lastActivityHebrew": "לפני 17 שעות",
+      "lastActivity": "2026-12-01T13:30:06.779Z",
+      "lastActivityHebrew": "לפני 58 דקות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -178,7 +178,7 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-11-30T18:27:42.944Z",
+        "lastActivity": "2026-12-01T13:30:06.779Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
@@ -1870,7 +1870,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "806M",
+      "size": "861M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1995,7 +1995,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "35M",
+      "size": "86M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
