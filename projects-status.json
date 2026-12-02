@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T19:23:22.892Z",
+  "lastUpdated": "2026-12-02T22:23:47.913Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 64,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-02T19:06:47.737Z",
-      "lastActivityHebrew": "לפני 16 דקות",
-      "size": "576M",
+      "lastActivity": "2026-12-02T22:11:39.686Z",
+      "lastActivityHebrew": "לפני 11 דקות",
+      "size": "578M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -68,68 +68,8 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-02T19:06:47.737Z",
+        "lastActivity": "2026-12-02T22:11:39.686Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
-      }
-    },
-    {
-      "name": "ran-portfolio",
-      "humanName": "פורטפוליו אישי",
-      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
-      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
-      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
-      "notes": null,
-      "category": "Portfolio",
-      "accentColor": "#3a4a6b",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-02T09:55:27.000Z",
-      "lastActivityHebrew": "לפני 9 שעות",
-      "size": "627M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "9 hours ago",
-        "lastCommitMessage": "Home cards: set the alt text for the three new crops",
-        "lastCommitDate": "2026-12-02 11:55:27 +0200",
-        "lastCommitHebrew": "לפני 9 שעות",
-        "isDirty": false,
-        "changedFiles": 0
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Home cards: set the alt text for the three new crops"
-        },
-        {
-          "type": "commit",
-          "text": "Home cards: new crops for Website redesign, AI production workflow and Kid-friendly Zoom"
-        },
-        {
-          "type": "commit",
-          "text": "Remove unused images and the old hero field"
-        },
-        {
-          "type": "chat",
-          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
-          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
-        },
-        {
-          "type": "chat",
-          "text": "Continue from where you left off.",
-          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
-        "lastActivity": "2026-11-13T23:05:07.620Z",
-        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
       }
     },
     {
@@ -145,8 +85,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-02T01:10:28.116Z",
-      "lastActivityHebrew": "לפני 18 שעות",
+      "lastActivity": "2026-12-02T20:38:44.425Z",
+      "lastActivityHebrew": "לפני שעה",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -178,8 +118,68 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-12-02T01:10:28.116Z",
+        "lastActivity": "2026-12-02T20:38:44.425Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+      }
+    },
+    {
+      "name": "ran-portfolio",
+      "humanName": "פורטפוליו אישי",
+      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
+      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
+      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "notes": null,
+      "category": "Portfolio",
+      "accentColor": "#3a4a6b",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-02T09:55:27.000Z",
+      "lastActivityHebrew": "לפני 12 שעות",
+      "size": "627M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
+      "source": "both",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "12 hours ago",
+        "lastCommitMessage": "Home cards: set the alt text for the three new crops",
+        "lastCommitDate": "2026-12-02 11:55:27 +0200",
+        "lastCommitHebrew": "לפני 12 שעות",
+        "isDirty": false,
+        "changedFiles": 0
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Home cards: set the alt text for the three new crops"
+        },
+        {
+          "type": "commit",
+          "text": "Home cards: new crops for Website redesign, AI production workflow and Kid-friendly Zoom"
+        },
+        {
+          "type": "commit",
+          "text": "Remove unused images and the old hero field"
+        },
+        {
+          "type": "chat",
+          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
+          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
+        },
+        {
+          "type": "chat",
+          "text": "Continue from where you left off.",
+          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
+        "lastActivity": "2026-11-13T23:05:07.620Z",
+        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
       }
     },
     {
