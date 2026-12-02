@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T07:21:01.398Z",
+  "lastUpdated": "2026-12-02T10:21:38.503Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 63,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-02T03:35:55.687Z",
-      "lastActivityHebrew": "לפני 3 שעות",
-      "size": "529M",
+      "lastActivity": "2026-12-02T10:20:42.093Z",
+      "lastActivityHebrew": "הרגע",
+      "size": "548M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -68,8 +68,68 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-02T03:35:55.687Z",
+        "lastActivity": "2026-12-02T10:20:42.093Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
+    },
+    {
+      "name": "ran-portfolio",
+      "humanName": "פורטפוליו אישי",
+      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
+      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
+      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "notes": null,
+      "category": "Portfolio",
+      "accentColor": "#3a4a6b",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-02T09:55:27.000Z",
+      "lastActivityHebrew": "לפני 26 דקות",
+      "size": "627M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
+      "source": "both",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "26 minutes ago",
+        "lastCommitMessage": "Home cards: set the alt text for the three new crops",
+        "lastCommitDate": "2026-12-02 11:55:27 +0200",
+        "lastCommitHebrew": "לפני 26 דקות",
+        "isDirty": false,
+        "changedFiles": 0
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Home cards: set the alt text for the three new crops"
+        },
+        {
+          "type": "commit",
+          "text": "Home cards: new crops for Website redesign, AI production workflow and Kid-friendly Zoom"
+        },
+        {
+          "type": "commit",
+          "text": "Remove unused images and the old hero field"
+        },
+        {
+          "type": "chat",
+          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
+          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
+        },
+        {
+          "type": "chat",
+          "text": "Continue from where you left off.",
+          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
+        "lastActivity": "2026-11-13T23:05:07.620Z",
+        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
       }
     },
     {
@@ -86,7 +146,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-02T01:10:28.116Z",
-      "lastActivityHebrew": "לפני 6 שעות",
+      "lastActivityHebrew": "לפני 9 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -123,66 +183,6 @@
       }
     },
     {
-      "name": "ran-portfolio",
-      "humanName": "פורטפוליו אישי",
-      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
-      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
-      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
-      "notes": null,
-      "category": "Portfolio",
-      "accentColor": "#3a4a6b",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-01T16:51:32.000Z",
-      "lastActivityHebrew": "לפני 14 שעות",
-      "size": "627M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "14 hours ago",
-        "lastCommitMessage": "TradersMood home card: W2c re-export (Priya bigger, head about 50px from the top)",
-        "lastCommitDate": "2026-12-01 18:51:32 +0200",
-        "lastCommitHebrew": "לפני 14 שעות",
-        "isDirty": false,
-        "changedFiles": 0
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "TradersMood home card: W2c re-export (Priya bigger, head about 50px from the top)"
-        },
-        {
-          "type": "commit",
-          "text": "TradersMood home card: W2b (the show's website hero) replaces L1"
-        },
-        {
-          "type": "commit",
-          "text": "Hero drift: every item at its own pace by kind, taller phone strip (300px)"
-        },
-        {
-          "type": "chat",
-          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
-          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
-        },
-        {
-          "type": "chat",
-          "text": "Continue from where you left off.",
-          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
-        "lastActivity": "2026-11-13T23:05:07.620Z",
-        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
-      }
-    },
-    {
       "name": "The5ers",
       "humanName": "The5ers",
       "tagline": "Ran Segal is interviewing for **Art Director** (studio lead) at **The5ers**, a prop trading firm in Ra'anana. This folder holds the interview prep and the current home assignment: …",
@@ -196,7 +196,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-11-26T07:57:51.551Z",
-      "lastActivityHebrew": "לפני 5 ימים",
+      "lastActivityHebrew": "לפני 6 ימים",
       "size": "982M",
       "isLive": false,
       "liveUrl": null,
@@ -928,7 +928,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "3 months ago",
+        "lastCommitRelative": "4 months ago",
         "lastCommitMessage": "Add Scene 02 \"Blue Wave\" storyboard and restore the director subagent",
         "lastCommitDate": "2026-08-20 00:44:49 +0300",
         "lastCommitHebrew": "לפני 3 חודשים",
@@ -1870,7 +1870,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "896M",
+      "size": "977M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
