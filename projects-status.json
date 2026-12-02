@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-02T13:22:24.398Z",
+  "lastUpdated": "2026-12-02T16:22:58.495Z",
   "lastUpdatedHebrew": "הרגע",
-  "projectCount": 63,
+  "projectCount": 64,
   "counts": {
     "live": 1,
     "building": 4,
     "paused": 3,
     "archive": 25,
-    "idea": 30
+    "idea": 31
   },
   "projects": [
     {
@@ -56,9 +56,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-02T12:46:47.317Z",
-      "lastActivityHebrew": "לפני 34 דקות",
-      "size": "574M",
+      "lastActivity": "2026-12-02T16:22:26.095Z",
+      "lastActivityHebrew": "הרגע",
+      "size": "575M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -68,7 +68,7 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-02T12:46:47.317Z",
+        "lastActivity": "2026-12-02T16:22:26.095Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
@@ -86,7 +86,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-02T09:55:27.000Z",
-      "lastActivityHebrew": "לפני 3 שעות",
+      "lastActivityHebrew": "לפני 6 שעות",
       "size": "627M",
       "isLive": false,
       "liveUrl": null,
@@ -95,10 +95,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "3 hours ago",
+        "lastCommitRelative": "6 hours ago",
         "lastCommitMessage": "Home cards: set the alt text for the three new crops",
         "lastCommitDate": "2026-12-02 11:55:27 +0200",
-        "lastCommitHebrew": "לפני 3 שעות",
+        "lastCommitHebrew": "לפני 6 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -146,7 +146,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-02T01:10:28.116Z",
-      "lastActivityHebrew": "לפני 12 שעות",
+      "lastActivityHebrew": "לפני 15 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -1871,6 +1871,31 @@
       "lastActivity": null,
       "lastActivityHebrew": "",
       "size": "994M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
+      "name": "page-library",
+      "humanName": "page-library",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#1a4d4d",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "idea",
+      "subStatus": null,
+      "lastActivity": null,
+      "lastActivityHebrew": "",
+      "size": "57M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
