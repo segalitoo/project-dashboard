@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T16:22:58.495Z",
+  "lastUpdated": "2026-12-02T19:23:22.892Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 64,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-02T16:22:26.095Z",
-      "lastActivityHebrew": "הרגע",
-      "size": "575M",
+      "lastActivity": "2026-12-02T19:06:47.737Z",
+      "lastActivityHebrew": "לפני 16 דקות",
+      "size": "576M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -68,7 +68,7 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-02T16:22:26.095Z",
+        "lastActivity": "2026-12-02T19:06:47.737Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
@@ -86,7 +86,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-02T09:55:27.000Z",
-      "lastActivityHebrew": "לפני 6 שעות",
+      "lastActivityHebrew": "לפני 9 שעות",
       "size": "627M",
       "isLive": false,
       "liveUrl": null,
@@ -95,10 +95,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "6 hours ago",
+        "lastCommitRelative": "9 hours ago",
         "lastCommitMessage": "Home cards: set the alt text for the three new crops",
         "lastCommitDate": "2026-12-02 11:55:27 +0200",
-        "lastCommitHebrew": "לפני 6 שעות",
+        "lastCommitHebrew": "לפני 9 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -146,7 +146,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-02T01:10:28.116Z",
-      "lastActivityHebrew": "לפני 15 שעות",
+      "lastActivityHebrew": "לפני 18 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -1870,7 +1870,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "994M",
+      "size": "996M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
