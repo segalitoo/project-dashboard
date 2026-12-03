@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T08:11:10.535Z",
+  "lastUpdated": "2026-12-03T11:11:37.534Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 64,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-03T06:35:00.886Z",
-      "lastActivityHebrew": "לפני שעה",
+      "lastActivityHebrew": "לפני 4 שעות",
       "size": "580M",
       "isLive": false,
       "liveUrl": null,
@@ -86,7 +86,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-02T20:38:44.425Z",
-      "lastActivityHebrew": "לפני 11 שעות",
+      "lastActivityHebrew": "לפני 14 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -136,7 +136,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-02T09:55:27.000Z",
-      "lastActivityHebrew": "לפני 22 שעות",
+      "lastActivityHebrew": "אתמול",
       "size": "627M",
       "isLive": false,
       "liveUrl": null,
@@ -145,10 +145,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "22 hours ago",
+        "lastCommitRelative": "25 hours ago",
         "lastCommitMessage": "Home cards: set the alt text for the three new crops",
         "lastCommitDate": "2026-12-02 11:55:27 +0200",
-        "lastCommitHebrew": "לפני 22 שעות",
+        "lastCommitHebrew": "אתמול",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -274,7 +274,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "10 weeks ago",
+        "lastCommitRelative": "2 months ago",
         "lastCommitMessage": "Fix sign-in in the installed iOS app with a one-time session handoff",
         "lastCommitDate": "2026-09-25 00:50:40 +0300",
         "lastCommitHebrew": "לפני 2 חודשים",
