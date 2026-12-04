@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T08:49:46.347Z",
+  "lastUpdated": "2026-12-04T23:01:33.672Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 65,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-04T08:39:28.000Z",
-      "lastActivityHebrew": "לפני 10 דקות",
+      "lastActivity": "2026-12-04T20:10:51.000Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "627M",
       "isLive": false,
       "liveUrl": null,
@@ -66,25 +66,25 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "10 minutes ago",
-        "lastCommitMessage": "Payoneer section: heading 'Systems I built at Payoneer.' and new lede",
-        "lastCommitDate": "2026-12-04 10:39:28 +0200",
-        "lastCommitHebrew": "לפני 10 דקות",
+        "lastCommitRelative": "3 hours ago",
+        "lastCommitMessage": "Hero lede: bind I and build, hold the lede until the fit, bind the ampersand in the close text",
+        "lastCommitDate": "2026-12-04 22:10:51 +0200",
+        "lastCommitHebrew": "לפני 2 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
       "recentActions": [
         {
           "type": "commit",
-          "text": "Payoneer section: heading 'Systems I built at Payoneer.' and new lede"
+          "text": "Hero lede: bind I and build, hold the lede until the fit, bind the ampersand in the close text"
         },
         {
           "type": "commit",
-          "text": "Home cards: set the alt text for the three new crops"
+          "text": "Hero lede: one owner for inline width and wrap, single pass after fonts, bind I in the tools lede"
         },
         {
           "type": "commit",
-          "text": "Home cards: new crops for Website redesign, AI production workflow and Kid-friendly Zoom"
+          "text": "Ledes: remove nowrap phrase binds, even line blocks via balance plus a small width fit"
         },
         {
           "type": "chat",
@@ -116,8 +116,8 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-03T06:35:00.886Z",
-      "lastActivityHebrew": "אתמול",
+      "lastActivity": "2026-12-04T20:06:46.269Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "580M",
       "isLive": false,
       "liveUrl": null,
@@ -128,7 +128,7 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-03T06:35:00.886Z",
+        "lastActivity": "2026-12-04T20:06:46.269Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
@@ -146,7 +146,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-02T20:38:44.425Z",
-      "lastActivityHebrew": "אתמול",
+      "lastActivityHebrew": "שלשום",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
