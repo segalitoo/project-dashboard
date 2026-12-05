@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T06:39:52.809Z",
+  "lastUpdated": "2026-12-05T12:16:50.336Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 65,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-04T20:10:51.000Z",
-      "lastActivityHebrew": "לפני 10 שעות",
+      "lastActivityHebrew": "לפני 16 שעות",
       "size": "627M",
       "isLive": false,
       "liveUrl": null,
@@ -66,10 +66,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "10 hours ago",
+        "lastCommitRelative": "16 hours ago",
         "lastCommitMessage": "Hero lede: bind I and build, hold the lede until the fit, bind the ampersand in the close text",
         "lastCommitDate": "2026-12-04 22:10:51 +0200",
-        "lastCommitHebrew": "לפני 10 שעות",
+        "lastCommitHebrew": "לפני 16 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -117,7 +117,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-04T20:06:46.269Z",
-      "lastActivityHebrew": "לפני 10 שעות",
+      "lastActivityHebrew": "לפני 16 שעות",
       "size": "580M",
       "isLive": false,
       "liveUrl": null,
@@ -225,7 +225,7 @@
       "status": "paused",
       "subStatus": null,
       "lastActivity": "2026-11-21T07:46:57.625Z",
-      "lastActivityHebrew": "השבוע",
+      "lastActivityHebrew": "לפני 2 שבועות",
       "size": "822M",
       "isLive": false,
       "liveUrl": null,
