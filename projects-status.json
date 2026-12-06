@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T17:19:05.289Z",
+  "lastUpdated": "2026-12-06T20:19:30.046Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 65,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-05T20:54:20.461Z",
-      "lastActivityHebrew": "לפני 20 שעות",
+      "lastActivityHebrew": "לפני 23 שעות",
       "size": "580M",
       "isLive": false,
       "liveUrl": null,
@@ -86,7 +86,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-04T20:10:51.000Z",
-      "lastActivityHebrew": "אתמול",
+      "lastActivityHebrew": "שלשום",
       "size": "627M",
       "isLive": false,
       "liveUrl": null,
@@ -98,7 +98,7 @@
         "lastCommitRelative": "2 days ago",
         "lastCommitMessage": "Hero lede: bind I and build, hold the lede until the fit, bind the ampersand in the close text",
         "lastCommitDate": "2026-12-04 22:10:51 +0200",
-        "lastCommitHebrew": "אתמול",
+        "lastCommitHebrew": "שלשום",
         "isDirty": false,
         "changedFiles": 0
       },
