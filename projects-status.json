@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-07T10:09:41.171Z",
+  "lastUpdated": "2026-12-07T13:10:14.572Z",
   "lastUpdatedHebrew": "הרגע",
-  "projectCount": 66,
+  "projectCount": 62,
   "counts": {
     "live": 1,
     "building": 5,
-    "paused": 4,
-    "archive": 25,
-    "idea": 31
+    "paused": 2,
+    "archive": 22,
+    "idea": 32
   },
   "projects": [
     {
@@ -56,9 +56,9 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-07T10:08:42.127Z",
-      "lastActivityHebrew": "הרגע",
-      "size": "305M",
+      "lastActivity": "2026-12-07T11:44:30.875Z",
+      "lastActivityHebrew": "לפני שעה",
+      "size": "335M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -74,37 +74,8 @@
       ],
       "lastSession": {
         "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
-        "lastActivity": "2026-12-07T10:08:42.127Z",
+        "lastActivity": "2026-12-07T11:44:30.875Z",
         "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
-      }
-    },
-    {
-      "name": "same-stage-reels",
-      "humanName": "same-stage-reels",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#8b3a8e",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-07T10:08:22.065Z",
-      "lastActivityHebrew": "לפני 1 דקות",
-      "size": "91M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "c5162eb2-dc00-4b11-8370-0c6e47ce861b",
-        "lastActivity": "2026-12-07T10:08:22.065Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
     {
@@ -120,9 +91,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-07T09:51:25.474Z",
-      "lastActivityHebrew": "לפני 17 דקות",
-      "size": "580M",
+      "lastActivity": "2026-12-07T11:25:55.744Z",
+      "lastActivityHebrew": "לפני שעה",
+      "size": "582M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -132,8 +103,37 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-07T09:51:25.474Z",
+        "lastActivity": "2026-12-07T11:25:55.744Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
+    },
+    {
+      "name": "same-stage-reels",
+      "humanName": "same-stage-reels",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#8b3a8e",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-07T11:25:50.381Z",
+      "lastActivityHebrew": "לפני שעה",
+      "size": "335M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "c5162eb2-dc00-4b11-8370-0c6e47ce861b",
+        "lastActivity": "2026-12-07T11:25:50.381Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
     {
@@ -150,7 +150,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-07T08:56:48.000Z",
-      "lastActivityHebrew": "לפני שעה",
+      "lastActivityHebrew": "לפני 4 שעות",
       "size": "628M",
       "isLive": false,
       "liveUrl": null,
@@ -159,10 +159,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "73 minutes ago",
+        "lastCommitRelative": "4 hours ago",
         "lastCommitMessage": "Hero lede (1024px up): rendered right edge held between title -20px and +50px",
         "lastCommitDate": "2026-12-07 10:56:48 +0200",
-        "lastCommitHebrew": "לפני שעה",
+        "lastCommitHebrew": "לפני 4 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -210,7 +210,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-07T08:46:39.590Z",
-      "lastActivityHebrew": "לפני שעה",
+      "lastActivityHebrew": "לפני 4 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -244,75 +244,6 @@
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
         "lastActivity": "2026-12-07T08:46:39.590Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
-      }
-    },
-    {
-      "name": "The5ers",
-      "humanName": "The5ers",
-      "tagline": "Ran Segal is interviewing for **Art Director** (studio lead) at **The5ers**, a prop trading firm in Ra'anana. This folder holds the interview prep and the current home assignment: …",
-      "longDescription": "Ran Segal is interviewing for **Art Director** (studio lead) at **The5ers**, a prop trading firm in Ra'anana. This folder holds the interview prep and the current home assignment: …",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#a87432",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "paused",
-      "subStatus": null,
-      "lastActivity": "2026-11-26T07:57:51.551Z",
-      "lastActivityHebrew": "השבוע",
-      "size": "913M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "aeb9a106-466b-4f12-91b6-638fa95727ae",
-        "lastActivity": "2026-11-26T07:57:51.551Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/impeccable/impeccable/4.5.2/skills/impeccable\n\nThi…"
-      }
-    },
-    {
-      "name": "tabspeak",
-      "humanName": "TabSpeak",
-      "tagline": "תוסף שמדבר את התוכן של הטאבים הפתוחים",
-      "longDescription": "תוסף דפדפן שקורא בקול את התוכן של הטאב הפעיל. שימושי לרב-משימה ולנגישות. בנוי על React 19 + Vite.",
-      "nextStep": "לתקן את הבאג שדווח (\"i think its not working\")",
-      "notes": null,
-      "category": "Productivity",
-      "accentColor": "#a06b9e",
-      "screenshot": null,
-      "stack": "TypeScript + React 19 + Vite",
-      "status": "paused",
-      "subStatus": null,
-      "lastActivity": "2026-11-21T07:46:57.625Z",
-      "lastActivityHebrew": "לפני 2 שבועות",
-      "size": "822M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "[Request interrupted by user]",
-          "sessionId": "18785f7f-0193-41cd-a958-b1435a30cf80"
-        },
-        {
-          "type": "chat",
-          "text": "@\"/Users/rannsegal/Claude/tabspeak/landing/image1.svg\"\n/remotion-best-practices  design a loop animation for this image.…",
-          "sessionId": "4d20594e-17b7-4675-b9b5-98e2bccda07a"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "18785f7f-0193-41cd-a958-b1435a30cf80",
-        "lastActivity": "2026-11-21T07:46:57.625Z",
-        "summary": "[Request interrupted by user]"
       }
     },
     {
@@ -597,41 +528,6 @@
         "sessionId": "0c2f1358-34d8-4173-9378-99f00876a6dd",
         "lastActivity": "2026-09-27T13:50:19.095Z",
         "summary": "You are acting as my Lead Product Architect and UX/UI Designer.\nTASK: Plan and design a cross-platform (mobile and deskt…"
-      }
-    },
-    {
-      "name": "Playtika",
-      "humanName": "Playtika",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#7a8a3a",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "archive",
-      "subStatus": null,
-      "lastActivity": "2026-09-24T10:50:41.414Z",
-      "lastActivityHebrew": "לפני 2 חודשים",
-      "size": "207M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "missing image of twinkle",
-          "sessionId": "fc0848a9-b3e1-4c1a-8c2d-6563db48e434"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "fc0848a9-b3e1-4c1a-8c2d-6563db48e434",
-        "lastActivity": "2026-09-24T10:50:41.414Z",
-        "summary": "missing image of twinkle"
       }
     },
     {
@@ -1166,56 +1062,6 @@
       }
     },
     {
-      "name": "shmup-reminder",
-      "humanName": "שמופ - תזכורות",
-      "tagline": "מנהל משימות בעברית RTL עם קלט קולי",
-      "longDescription": "אפליקציית web ל-iOS ו-Android (PWA) לניהול משימות יומיות בעברית. תמיכה מלאה ב-RTL, swipe gestures, haptic feedback, ושמירה ב-Supabase. הוקם במקור ב-Lovable, עכשיו בפיתוח מקומי.",
-      "nextStep": "לבדוק את ה-edge case של partial swipe",
-      "notes": null,
-      "category": "Productivity",
-      "accentColor": "#c9885f",
-      "screenshot": null,
-      "stack": "TypeScript + React 18 + Vite + Supabase",
-      "status": "archive",
-      "subStatus": null,
-      "lastActivity": "2026-08-09T23:53:58.457Z",
-      "lastActivityHebrew": "לפני 3 חודשים",
-      "size": "377M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/shmup-reminder",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "4 months ago",
-        "lastCommitMessage": "Ignore Supabase CLI scratch directory",
-        "lastCommitDate": "2026-08-10 02:28:12 +0300",
-        "lastCommitHebrew": "לפני 3 חודשים",
-        "isDirty": true,
-        "changedFiles": 9
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Ignore Supabase CLI scratch directory"
-        },
-        {
-          "type": "commit",
-          "text": "Add CLAUDE.md"
-        },
-        {
-          "type": "commit",
-          "text": "Read Supabase key from either env var name"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "d141b2d9-2443-440b-b6e5-5a4560eac15f",
-        "lastActivity": "2026-08-09T23:53:58.457Z",
-        "summary": ""
-      }
-    },
-    {
       "name": "Project-hub",
       "humanName": "Project-hub",
       "tagline": "HTML/CSS/JS",
@@ -1269,98 +1115,6 @@
         "lastActivity": "2026-07-20T20:38:42.981Z",
         "summary": "1 done.\n2 - attached image. is this the place?"
       }
-    },
-    {
-      "name": "co-headshot",
-      "humanName": "co-headshot",
-      "tagline": "TypeScript + Next.js + Supabase",
-      "longDescription": "פרוייקט ב-TypeScript + Next.js + Supabase",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#1a4d4d",
-      "screenshot": null,
-      "stack": "TypeScript + Next.js + Supabase",
-      "status": "archive",
-      "subStatus": null,
-      "lastActivity": "2026-07-19T00:04:45.000Z",
-      "lastActivityHebrew": "לפני כחצי שנה",
-      "size": "437M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/co-headshot",
-      "source": "local",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "5 months ago",
-        "lastCommitMessage": "Migrate attire step to Bria gen_fill with a real-face guarantee",
-        "lastCommitDate": "2026-07-19 03:04:45 +0300",
-        "lastCommitHebrew": "לפני כחצי שנה",
-        "isDirty": false,
-        "changedFiles": 0
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Migrate attire step to Bria gen_fill with a real-face guarantee"
-        },
-        {
-          "type": "commit",
-          "text": "Fix Bria background-removal endpoint path"
-        },
-        {
-          "type": "commit",
-          "text": "Add Bria as a trial background-removal provider"
-        }
-      ],
-      "lastSession": null
-    },
-    {
-      "name": "newsletter",
-      "humanName": "newsletter",
-      "tagline": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-      "longDescription": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#7a8a3a",
-      "screenshot": null,
-      "stack": "TypeScript + Next.js + Supabase",
-      "status": "archive",
-      "subStatus": null,
-      "lastActivity": "2026-06-16T19:24:30.000Z",
-      "lastActivityHebrew": "לפני כחצי שנה",
-      "size": "287M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/newsletter",
-      "source": "local",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "6 months ago",
-        "lastCommitMessage": "Pre-fill non-secret values in .env.example for easier setup",
-        "lastCommitDate": "2026-06-16 19:24:30 +0000",
-        "lastCommitHebrew": "לפני כחצי שנה",
-        "isDirty": true,
-        "changedFiles": 1
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Pre-fill non-secret values in .env.example for easier setup"
-        },
-        {
-          "type": "commit",
-          "text": "Harden RSS ingestion: browser UA + verified feed URLs"
-        },
-        {
-          "type": "commit",
-          "text": "Add SETUP.md with configuration and run guide"
-        }
-      ],
-      "lastSession": null
     },
     {
       "name": "project-dashboard",
@@ -1422,6 +1176,39 @@
         "lastCommitMessage": "",
         "lastCommitDate": "2026-04-05T23:18:42Z",
         "lastCommitHebrew": "לפני 8 חודשים",
+        "isDirty": false,
+        "changedFiles": 0
+      },
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
+      "name": "shmup-reminder",
+      "humanName": "שמופ - תזכורות",
+      "tagline": "מנהל משימות בעברית RTL עם קלט קולי",
+      "longDescription": "אפליקציית web ל-iOS ו-Android (PWA) לניהול משימות יומיות בעברית. תמיכה מלאה ב-RTL, swipe gestures, haptic feedback, ושמירה ב-Supabase. הוקם במקור ב-Lovable, עכשיו בפיתוח מקומי.",
+      "nextStep": "לבדוק את ה-edge case של partial swipe",
+      "notes": null,
+      "category": "Productivity",
+      "accentColor": "#c9885f",
+      "screenshot": null,
+      "stack": "TypeScript",
+      "status": "archive",
+      "subStatus": null,
+      "lastActivity": "2026-02-26T21:49:09Z",
+      "lastActivityHebrew": "לפני 9 חודשים",
+      "size": "cloud",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/shmup-reminder",
+      "source": "cloud",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "",
+        "lastCommitMessage": "",
+        "lastCommitDate": "2026-02-26T21:49:09Z",
+        "lastCommitHebrew": "לפני 9 חודשים",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -1670,31 +1457,6 @@
       "lastSession": null
     },
     {
-      "name": "KDP book ",
-      "humanName": "KDP book ",
-      "tagline": "Local pipeline for 6x9 kids graphic novels (ages 6-9) on Amazon KDP. Replaces the old Figma plugin in `../Comic generator/` (its `code.js` is truncated and `code.ts` is a stub that…",
-      "longDescription": "Local pipeline for 6x9 kids graphic novels (ages 6-9) on Amazon KDP. Replaces the old Figma plugin in `../Comic generator/` (its `code.js` is truncated and `code.ts` is a stub that…",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#8b3a2e",
-      "screenshot": null,
-      "stack": "Node.js",
-      "status": "idea",
-      "subStatus": null,
-      "lastActivity": null,
-      "lastActivityHebrew": "",
-      "size": "762M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": null
-    },
-    {
       "name": "Landing page",
       "humanName": "Landing page",
       "tagline": "Unknown",
@@ -1735,31 +1497,6 @@
       "lastActivity": null,
       "lastActivityHebrew": "",
       "size": "8.4M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": null
-    },
-    {
-      "name": "Ryze",
-      "humanName": "Ryze",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#c9885f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "idea",
-      "subStatus": null,
-      "lastActivity": null,
-      "lastActivityHebrew": "",
-      "size": "1.7G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1835,6 +1572,31 @@
       "lastActivity": null,
       "lastActivityHebrew": "",
       "size": "25M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
+      "name": "apptimus-redesign",
+      "humanName": "apptimus-redesign",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#3d5a3d",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "idea",
+      "subStatus": null,
+      "lastActivity": null,
+      "lastActivityHebrew": "",
+      "size": "6.6M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1995,6 +1757,31 @@
       "lastSession": null
     },
     {
+      "name": "payoneer-motion",
+      "humanName": "payoneer-motion",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#a87432",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "idea",
+      "subStatus": null,
+      "lastActivity": null,
+      "lastActivityHebrew": "",
+      "size": "60M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
       "name": "pear-animation",
       "humanName": "Pear Animation",
       "tagline": "ניסויי אנימציה",
@@ -2145,21 +1932,21 @@
       "lastSession": null
     },
     {
-      "name": "yaels-house",
-      "humanName": "yaels-house",
+      "name": "tools",
+      "humanName": "tools",
       "tagline": "Unknown",
       "longDescription": "פרוייקט ב-Unknown",
       "nextStep": null,
       "notes": null,
       "category": null,
-      "accentColor": "#1a4d4d",
+      "accentColor": "#5f9d7f",
       "screenshot": null,
       "stack": "Unknown",
       "status": "idea",
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "183M",
+      "size": "13M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -2213,6 +2000,31 @@
       "isLive": false,
       "liveUrl": null,
       "githubUrl": "https://github.com/segalitoo/ai-academy-jordan",
+      "source": "cloud",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
+      "name": "tabspeak",
+      "humanName": "TabSpeak",
+      "tagline": "תוסף שמדבר את התוכן של הטאבים הפתוחים",
+      "longDescription": "תוסף דפדפן שקורא בקול את התוכן של הטאב הפעיל. שימושי לרב-משימה ולנגישות. בנוי על React 19 + Vite.",
+      "nextStep": "לתקן את הבאג שדווח (\"i think its not working\")",
+      "notes": null,
+      "category": "Productivity",
+      "accentColor": "#a06b9e",
+      "screenshot": null,
+      "stack": "—",
+      "status": "idea",
+      "subStatus": null,
+      "lastActivity": null,
+      "lastActivityHebrew": "",
+      "size": "meta",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
       "source": "cloud",
       "hasGit": false,
       "git": null,
