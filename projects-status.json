@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T16:10:41.880Z",
+  "lastUpdated": "2026-12-07T19:11:04.263Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-07T11:44:30.875Z",
-      "lastActivityHebrew": "לפני 4 שעות",
+      "lastActivity": "2026-12-07T19:03:56.466Z",
+      "lastActivityHebrew": "לפני 7 דקות",
       "size": "335M",
       "isLive": false,
       "liveUrl": null,
@@ -74,7 +74,7 @@
       ],
       "lastSession": {
         "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
-        "lastActivity": "2026-12-07T11:44:30.875Z",
+        "lastActivity": "2026-12-07T19:03:56.466Z",
         "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
       }
     },
@@ -91,9 +91,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-07T11:25:55.744Z",
-      "lastActivityHebrew": "לפני 4 שעות",
-      "size": "582M",
+      "lastActivity": "2026-12-07T17:00:52.373Z",
+      "lastActivityHebrew": "לפני 2 שעות",
+      "size": "583M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -103,7 +103,7 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-07T11:25:55.744Z",
+        "lastActivity": "2026-12-07T17:00:52.373Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
@@ -120,9 +120,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-07T11:25:50.381Z",
-      "lastActivityHebrew": "לפני 4 שעות",
-      "size": "335M",
+      "lastActivity": "2026-12-07T16:54:10.802Z",
+      "lastActivityHebrew": "לפני 2 שעות",
+      "size": "345M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -132,7 +132,7 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "c5162eb2-dc00-4b11-8370-0c6e47ce861b",
-        "lastActivity": "2026-12-07T11:25:50.381Z",
+        "lastActivity": "2026-12-07T16:54:10.802Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
@@ -149,8 +149,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-07T08:56:48.000Z",
-      "lastActivityHebrew": "לפני 7 שעות",
+      "lastActivity": "2026-12-07T16:36:04.000Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "628M",
       "isLive": false,
       "liveUrl": null,
@@ -159,14 +159,18 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "7 hours ago",
-        "lastCommitMessage": "Hero lede (1024px up): rendered right edge held between title -20px and +50px",
-        "lastCommitDate": "2026-12-07 10:56:48 +0200",
-        "lastCommitHebrew": "לפני 7 שעות",
+        "lastCommitRelative": "3 hours ago",
+        "lastCommitMessage": "Home hero: the pile opening (Addendum 9)",
+        "lastCommitDate": "2026-12-07 18:36:04 +0200",
+        "lastCommitHebrew": "לפני 2 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
       "recentActions": [
+        {
+          "type": "commit",
+          "text": "Home hero: the pile opening (Addendum 9)"
+        },
         {
           "type": "commit",
           "text": "Hero lede (1024px up): rendered right edge held between title -20px and +50px"
@@ -174,10 +178,6 @@
         {
           "type": "commit",
           "text": "Hero lede: width search from title minus 60px to title plus 50px (641px up)"
-        },
-        {
-          "type": "commit",
-          "text": "Hero lede: width search limited to the title's width plus 40px (641px up)"
         },
         {
           "type": "chat",
@@ -210,7 +210,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-07T08:46:39.590Z",
-      "lastActivityHebrew": "לפני 7 שעות",
+      "lastActivityHebrew": "לפני 10 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -1596,7 +1596,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "6.6M",
+      "size": "7.8M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
