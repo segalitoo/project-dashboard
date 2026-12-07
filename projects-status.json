@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:11:04.263Z",
+  "lastUpdated": "2026-12-07T22:11:23.967Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-07T19:03:56.466Z",
-      "lastActivityHebrew": "לפני 7 דקות",
+      "lastActivity": "2026-12-07T19:48:22.360Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "335M",
       "isLive": false,
       "liveUrl": null,
@@ -74,126 +74,8 @@
       ],
       "lastSession": {
         "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
-        "lastActivity": "2026-12-07T19:03:56.466Z",
+        "lastActivity": "2026-12-07T19:48:22.360Z",
         "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
-      }
-    },
-    {
-      "name": "Company",
-      "humanName": "Company",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#b85f5f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-07T17:00:52.373Z",
-      "lastActivityHebrew": "לפני 2 שעות",
-      "size": "583M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-07T17:00:52.373Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
-      }
-    },
-    {
-      "name": "same-stage-reels",
-      "humanName": "same-stage-reels",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#8b3a8e",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-07T16:54:10.802Z",
-      "lastActivityHebrew": "לפני 2 שעות",
-      "size": "345M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "c5162eb2-dc00-4b11-8370-0c6e47ce861b",
-        "lastActivity": "2026-12-07T16:54:10.802Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
-      }
-    },
-    {
-      "name": "ran-portfolio",
-      "humanName": "פורטפוליו אישי",
-      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
-      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
-      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
-      "notes": null,
-      "category": "Portfolio",
-      "accentColor": "#3a4a6b",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-07T16:36:04.000Z",
-      "lastActivityHebrew": "לפני 2 שעות",
-      "size": "628M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "3 hours ago",
-        "lastCommitMessage": "Home hero: the pile opening (Addendum 9)",
-        "lastCommitDate": "2026-12-07 18:36:04 +0200",
-        "lastCommitHebrew": "לפני 2 שעות",
-        "isDirty": false,
-        "changedFiles": 0
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Home hero: the pile opening (Addendum 9)"
-        },
-        {
-          "type": "commit",
-          "text": "Hero lede (1024px up): rendered right edge held between title -20px and +50px"
-        },
-        {
-          "type": "commit",
-          "text": "Hero lede: width search from title minus 60px to title plus 50px (641px up)"
-        },
-        {
-          "type": "chat",
-          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
-          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
-        },
-        {
-          "type": "chat",
-          "text": "Continue from where you left off.",
-          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
-        "lastActivity": "2026-11-13T23:05:07.620Z",
-        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
       }
     },
     {
@@ -209,8 +91,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-07T08:46:39.590Z",
-      "lastActivityHebrew": "לפני 10 שעות",
+      "lastActivity": "2026-12-07T19:19:19.051Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -242,8 +124,126 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-12-07T08:46:39.590Z",
+        "lastActivity": "2026-12-07T19:19:19.051Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+      }
+    },
+    {
+      "name": "Company",
+      "humanName": "Company",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#b85f5f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-07T17:00:52.373Z",
+      "lastActivityHebrew": "לפני 5 שעות",
+      "size": "583M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
+        "lastActivity": "2026-12-07T17:00:52.373Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
+    },
+    {
+      "name": "same-stage-reels",
+      "humanName": "same-stage-reels",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#8b3a8e",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-07T16:54:10.802Z",
+      "lastActivityHebrew": "לפני 5 שעות",
+      "size": "345M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "c5162eb2-dc00-4b11-8370-0c6e47ce861b",
+        "lastActivity": "2026-12-07T16:54:10.802Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+      }
+    },
+    {
+      "name": "ran-portfolio",
+      "humanName": "פורטפוליו אישי",
+      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
+      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
+      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "notes": null,
+      "category": "Portfolio",
+      "accentColor": "#3a4a6b",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-07T16:36:04.000Z",
+      "lastActivityHebrew": "לפני 5 שעות",
+      "size": "628M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
+      "source": "both",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "6 hours ago",
+        "lastCommitMessage": "Home hero: the pile opening (Addendum 9)",
+        "lastCommitDate": "2026-12-07 18:36:04 +0200",
+        "lastCommitHebrew": "לפני 5 שעות",
+        "isDirty": false,
+        "changedFiles": 0
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Home hero: the pile opening (Addendum 9)"
+        },
+        {
+          "type": "commit",
+          "text": "Hero lede (1024px up): rendered right edge held between title -20px and +50px"
+        },
+        {
+          "type": "commit",
+          "text": "Hero lede: width search from title minus 60px to title plus 50px (641px up)"
+        },
+        {
+          "type": "chat",
+          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
+          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
+        },
+        {
+          "type": "chat",
+          "text": "Continue from where you left off.",
+          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
+        "lastActivity": "2026-11-13T23:05:07.620Z",
+        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
       }
     },
     {
@@ -1596,7 +1596,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "7.8M",
+      "size": "24M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
