@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T15:31:31.964Z",
+  "lastUpdated": "2026-12-08T18:32:55.220Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -44,6 +44,46 @@
       "lastSession": null
     },
     {
+      "name": "page-library",
+      "humanName": "page-library",
+      "tagline": "HTML/CSS/JS",
+      "longDescription": "פרוייקט ב-HTML/CSS/JS",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#1a4d4d",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-08T16:04:48.303Z",
+      "lastActivityHebrew": "לפני 2 שעות",
+      "size": "373M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
+          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
+        },
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
+          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
+        "lastActivity": "2026-12-08T16:04:48.303Z",
+        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
+      }
+    },
+    {
       "name": "brand-system",
       "humanName": "brand-system",
       "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
@@ -57,7 +97,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-08T15:15:13.028Z",
-      "lastActivityHebrew": "לפני 16 דקות",
+      "lastActivityHebrew": "לפני 3 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -94,46 +134,6 @@
       }
     },
     {
-      "name": "page-library",
-      "humanName": "page-library",
-      "tagline": "HTML/CSS/JS",
-      "longDescription": "פרוייקט ב-HTML/CSS/JS",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#1a4d4d",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-08T14:59:27.340Z",
-      "lastActivityHebrew": "לפני 31 דקות",
-      "size": "357M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
-          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
-        },
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
-          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-08T14:59:27.340Z",
-        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
-      }
-    },
-    {
       "name": "ran-portfolio",
       "humanName": "פורטפוליו אישי",
       "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
@@ -147,7 +147,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-08T13:22:13.000Z",
-      "lastActivityHebrew": "לפני 2 שעות",
+      "lastActivityHebrew": "לפני 5 שעות",
       "size": "642M",
       "isLive": false,
       "liveUrl": null,
@@ -156,10 +156,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "2 hours ago",
+        "lastCommitRelative": "5 hours ago",
         "lastCommitMessage": "Ad pages: remove the Not affiliated list items",
         "lastCommitDate": "2026-12-08 15:22:13 +0200",
-        "lastCommitHebrew": "לפני 2 שעות",
+        "lastCommitHebrew": "לפני 5 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -207,7 +207,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-08T12:22:01.934Z",
-      "lastActivityHebrew": "לפני 3 שעות",
+      "lastActivityHebrew": "לפני 6 שעות",
       "size": "357M",
       "isLive": false,
       "liveUrl": null,
@@ -236,7 +236,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-07T17:00:52.373Z",
-      "lastActivityHebrew": "לפני 22 שעות",
+      "lastActivityHebrew": "אתמול",
       "size": "583M",
       "isLive": false,
       "liveUrl": null,
