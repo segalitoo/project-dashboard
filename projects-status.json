@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T10:39:52.342Z",
+  "lastUpdated": "2026-12-09T13:40:13.185Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -44,6 +44,66 @@
       "lastSession": null
     },
     {
+      "name": "ran-portfolio",
+      "humanName": "פורטפוליו אישי",
+      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
+      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
+      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "notes": null,
+      "category": "Portfolio",
+      "accentColor": "#3a4a6b",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-09T12:54:33.000Z",
+      "lastActivityHebrew": "לפני 45 דקות",
+      "size": "643M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
+      "source": "both",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "46 minutes ago",
+        "lastCommitMessage": "Scroll fixes: vendor stamp via restamp, print reveals no transition, restored-scroll units show at once, iteration-log lenis rule",
+        "lastCommitDate": "2026-12-09 14:54:33 +0200",
+        "lastCommitHebrew": "לפני 45 דקות",
+        "isDirty": false,
+        "changedFiles": 0
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Scroll fixes: vendor stamp via restamp, print reveals no transition, restored-scroll units show at once, iteration-log lenis rule"
+        },
+        {
+          "type": "commit",
+          "text": "Scroll: anchors glide by a number (exact native landing), keys settle a running glide, print shows reveals, restamp"
+        },
+        {
+          "type": "commit",
+          "text": "Wire scroll into every page, motion stage return glides, bg-out nested scroll, restamp"
+        },
+        {
+          "type": "chat",
+          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
+          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
+        },
+        {
+          "type": "chat",
+          "text": "Continue from where you left off.",
+          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
+        "lastActivity": "2026-11-13T23:05:07.620Z",
+        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
+      }
+    },
+    {
       "name": "page-library",
       "humanName": "page-library",
       "tagline": "HTML/CSS/JS",
@@ -56,8 +116,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-09T10:37:55.752Z",
-      "lastActivityHebrew": "לפני 1 דקות",
+      "lastActivity": "2026-12-09T12:49:37.814Z",
+      "lastActivityHebrew": "לפני 50 דקות",
       "size": "3.4G",
       "isLive": false,
       "liveUrl": null,
@@ -79,66 +139,8 @@
       ],
       "lastSession": {
         "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-09T10:37:55.752Z",
+        "lastActivity": "2026-12-09T12:49:37.814Z",
         "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
-      }
-    },
-    {
-      "name": "Company",
-      "humanName": "Company",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#b85f5f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-09T10:22:36.358Z",
-      "lastActivityHebrew": "לפני 17 דקות",
-      "size": "608M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-09T10:22:36.358Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
-      }
-    },
-    {
-      "name": "same-stage-reels",
-      "humanName": "same-stage-reels",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#8b3a8e",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-08T19:05:30.729Z",
-      "lastActivityHebrew": "לפני 15 שעות",
-      "size": "434M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "c5162eb2-dc00-4b11-8370-0c6e47ce861b",
-        "lastActivity": "2026-12-08T19:05:30.729Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
     {
@@ -154,8 +156,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-08T15:15:13.028Z",
-      "lastActivityHebrew": "לפני 19 שעות",
+      "lastActivity": "2026-12-09T11:57:26.116Z",
+      "lastActivityHebrew": "לפני שעה",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -187,68 +189,66 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-12-08T15:15:13.028Z",
+        "lastActivity": "2026-12-09T11:57:26.116Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
     {
-      "name": "ran-portfolio",
-      "humanName": "פורטפוליו אישי",
-      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
-      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
-      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "name": "Company",
+      "humanName": "Company",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
       "notes": null,
-      "category": "Portfolio",
-      "accentColor": "#3a4a6b",
+      "category": null,
+      "accentColor": "#b85f5f",
       "screenshot": null,
-      "stack": "HTML/CSS/JS",
+      "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-08T13:22:13.000Z",
-      "lastActivityHebrew": "לפני 21 שעות",
-      "size": "642M",
+      "lastActivity": "2026-12-09T11:39:01.791Z",
+      "lastActivityHebrew": "לפני 2 שעות",
+      "size": "614M",
       "isLive": false,
       "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "21 hours ago",
-        "lastCommitMessage": "Ad pages: remove the Not affiliated list items",
-        "lastCommitDate": "2026-12-08 15:22:13 +0200",
-        "lastCommitHebrew": "לפני 21 שעות",
-        "isDirty": false,
-        "changedFiles": 0
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Ad pages: remove the Not affiliated list items"
-        },
-        {
-          "type": "commit",
-          "text": "Mend label: drop the disclaimer words"
-        },
-        {
-          "type": "commit",
-          "text": "Motion group: sound videos stay on their last frame with a replay button; new labels for ADHD quiz ad and Byology ep 1"
-        },
-        {
-          "type": "chat",
-          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
-          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
-        },
-        {
-          "type": "chat",
-          "text": "Continue from where you left off.",
-          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
-        }
-      ],
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
       "lastSession": {
-        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
-        "lastActivity": "2026-11-13T23:05:07.620Z",
-        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
+        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
+        "lastActivity": "2026-12-09T11:39:01.791Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
+    },
+    {
+      "name": "same-stage-reels",
+      "humanName": "same-stage-reels",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#8b3a8e",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-08T19:05:30.729Z",
+      "lastActivityHebrew": "לפני 18 שעות",
+      "size": "434M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "c5162eb2-dc00-4b11-8370-0c6e47ce861b",
+        "lastActivity": "2026-12-08T19:05:30.729Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
     {
@@ -847,7 +847,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "3 months ago",
+        "lastCommitRelative": "4 months ago",
         "lastCommitMessage": "Add verified API payloads, executable render helpers, and a free-lane self test",
         "lastCommitDate": "2026-08-27 03:43:42 +0300",
         "lastCommitHebrew": "לפני 3 חודשים",
