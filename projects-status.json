@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T21:33:16.639Z",
+  "lastUpdated": "2026-12-09T01:52:35.062Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-08T21:32:57.620Z",
-      "lastActivityHebrew": "הרגע",
-      "size": "836M",
+      "lastActivity": "2026-12-09T01:41:20.543Z",
+      "lastActivityHebrew": "לפני 11 דקות",
+      "size": "2.4G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -79,7 +79,7 @@
       ],
       "lastSession": {
         "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-08T21:32:57.620Z",
+        "lastActivity": "2026-12-09T01:41:20.543Z",
         "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
       }
     },
@@ -96,9 +96,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-08T20:51:09.990Z",
-      "lastActivityHebrew": "לפני 41 דקות",
-      "size": "583M",
+      "lastActivity": "2026-12-09T01:40:46.670Z",
+      "lastActivityHebrew": "לפני 11 דקות",
+      "size": "591M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -108,7 +108,7 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-08T20:51:09.990Z",
+        "lastActivity": "2026-12-09T01:40:46.670Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
@@ -126,7 +126,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-08T19:05:30.729Z",
-      "lastActivityHebrew": "לפני 2 שעות",
+      "lastActivityHebrew": "לפני 6 שעות",
       "size": "434M",
       "isLive": false,
       "liveUrl": null,
@@ -155,7 +155,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-08T15:15:13.028Z",
-      "lastActivityHebrew": "לפני 6 שעות",
+      "lastActivityHebrew": "לפני 10 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -205,7 +205,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-08T13:22:13.000Z",
-      "lastActivityHebrew": "לפני 8 שעות",
+      "lastActivityHebrew": "לפני 12 שעות",
       "size": "642M",
       "isLive": false,
       "liveUrl": null,
@@ -214,10 +214,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "8 hours ago",
+        "lastCommitRelative": "13 hours ago",
         "lastCommitMessage": "Ad pages: remove the Not affiliated list items",
         "lastCommitDate": "2026-12-08 15:22:13 +0200",
-        "lastCommitHebrew": "לפני 8 שעות",
+        "lastCommitHebrew": "לפני 12 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -374,7 +374,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "5 weeks ago",
+        "lastCommitRelative": "6 weeks ago",
         "lastCommitMessage": "Fix review findings: model timeouts, subagent turns, cross-session hide/mute, stale owner takeover, fast session start, speech priority, Esc not an error",
         "lastCommitDate": "2026-10-31 14:09:35 +0200",
         "lastCommitHebrew": "לפני חודש",
@@ -1601,7 +1601,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "42M",
+      "size": "44M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
