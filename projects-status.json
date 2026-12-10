@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T23:34:19.252Z",
+  "lastUpdated": "2026-12-10T10:18:21.353Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-09T12:54:33.000Z",
-      "lastActivityHebrew": "לפני 10 שעות",
+      "lastActivity": "2026-12-10T09:50:54.000Z",
+      "lastActivityHebrew": "לפני 27 דקות",
       "size": "643M",
       "isLive": false,
       "liveUrl": null,
@@ -65,26 +65,26 @@
       "source": "both",
       "hasGit": true,
       "git": {
-        "branch": "main",
-        "lastCommitRelative": "11 hours ago",
-        "lastCommitMessage": "Scroll fixes: vendor stamp via restamp, print reveals no transition, restored-scroll units show at once, iteration-log lenis rule",
-        "lastCommitDate": "2026-12-09 14:54:33 +0200",
-        "lastCommitHebrew": "לפני 10 שעות",
+        "branch": "inhouse-card",
+        "lastCommitRelative": "27 minutes ago",
+        "lastCommitMessage": "Restore 46vw sizes on the two G3 images (still two-up)",
+        "lastCommitDate": "2026-12-10 11:50:54 +0200",
+        "lastCommitHebrew": "לפני 27 דקות",
         "isDirty": false,
         "changedFiles": 0
       },
       "recentActions": [
         {
           "type": "commit",
+          "text": "Restore 46vw sizes on the two G3 images (still two-up)"
+        },
+        {
+          "type": "commit",
+          "text": "Add Inhouse to the AI systems group: three live-app cards in thirds, new group lede"
+        },
+        {
+          "type": "commit",
           "text": "Scroll fixes: vendor stamp via restamp, print reveals no transition, restored-scroll units show at once, iteration-log lenis rule"
-        },
-        {
-          "type": "commit",
-          "text": "Scroll: anchors glide by a number (exact native landing), keys settle a running glide, print shows reveals, restamp"
-        },
-        {
-          "type": "commit",
-          "text": "Wire scroll into every page, motion stage return glides, bg-out nested scroll, restamp"
         },
         {
           "type": "chat",
@@ -104,46 +104,6 @@
       }
     },
     {
-      "name": "page-library",
-      "humanName": "page-library",
-      "tagline": "HTML/CSS/JS",
-      "longDescription": "פרוייקט ב-HTML/CSS/JS",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#1a4d4d",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-09T12:49:37.814Z",
-      "lastActivityHebrew": "לפני 10 שעות",
-      "size": "3.4G",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
-          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
-        },
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
-          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-09T12:49:37.814Z",
-        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
-      }
-    },
-    {
       "name": "brand-system",
       "humanName": "brand-system",
       "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
@@ -156,8 +116,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-09T11:57:26.116Z",
-      "lastActivityHebrew": "לפני 11 שעות",
+      "lastActivity": "2026-12-10T02:40:33.706Z",
+      "lastActivityHebrew": "לפני 7 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -189,7 +149,7 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-12-09T11:57:26.116Z",
+        "lastActivity": "2026-12-10T02:40:33.706Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
@@ -206,8 +166,8 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-09T11:39:01.791Z",
-      "lastActivityHebrew": "לפני 11 שעות",
+      "lastActivity": "2026-12-10T00:35:08.307Z",
+      "lastActivityHebrew": "לפני 9 שעות",
       "size": "614M",
       "isLive": false,
       "liveUrl": null,
@@ -218,8 +178,48 @@
       "recentActions": [],
       "lastSession": {
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-09T11:39:01.791Z",
+        "lastActivity": "2026-12-10T00:35:08.307Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
+    },
+    {
+      "name": "page-library",
+      "humanName": "page-library",
+      "tagline": "HTML/CSS/JS",
+      "longDescription": "פרוייקט ב-HTML/CSS/JS",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#1a4d4d",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-09T12:49:37.814Z",
+      "lastActivityHebrew": "לפני 21 שעות",
+      "size": "3.4G",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
+          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
+        },
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
+          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
+        "lastActivity": "2026-12-09T12:49:37.814Z",
+        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
       }
     },
     {
