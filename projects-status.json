@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-12-10T10:18:21.353Z",
+  "lastUpdated": "2026-12-10T14:36:29.115Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
     "live": 1,
     "building": 5,
-    "paused": 2,
-    "archive": 22,
+    "paused": 1,
+    "archive": 23,
     "idea": 32
   },
   "projects": [
@@ -56,24 +56,28 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-10T09:50:54.000Z",
-      "lastActivityHebrew": "לפני 27 דקות",
-      "size": "643M",
+      "lastActivity": "2026-12-10T13:15:20.000Z",
+      "lastActivityHebrew": "לפני שעה",
+      "size": "644M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": "https://github.com/segalitoo/ran-portfolio",
       "source": "both",
       "hasGit": true,
       "git": {
-        "branch": "inhouse-card",
-        "lastCommitRelative": "27 minutes ago",
-        "lastCommitMessage": "Restore 46vw sizes on the two G3 images (still two-up)",
-        "lastCommitDate": "2026-12-10 11:50:54 +0200",
-        "lastCommitHebrew": "לפני 27 דקות",
+        "branch": "inhouse-g5",
+        "lastCommitRelative": "81 minutes ago",
+        "lastCommitMessage": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift",
+        "lastCommitDate": "2026-12-10 15:15:20 +0200",
+        "lastCommitHebrew": "לפני שעה",
         "isDirty": false,
         "changedFiles": 0
       },
       "recentActions": [
+        {
+          "type": "commit",
+          "text": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift"
+        },
         {
           "type": "commit",
           "text": "Restore 46vw sizes on the two G3 images (still two-up)"
@@ -81,10 +85,6 @@
         {
           "type": "commit",
           "text": "Add Inhouse to the AI systems group: three live-app cards in thirds, new group lede"
-        },
-        {
-          "type": "commit",
-          "text": "Scroll fixes: vendor stamp via restamp, print reveals no transition, restored-scroll units show at once, iteration-log lenis rule"
         },
         {
           "type": "chat",
@@ -117,7 +117,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T02:40:33.706Z",
-      "lastActivityHebrew": "לפני 7 שעות",
+      "lastActivityHebrew": "לפני 11 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -167,7 +167,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T00:35:08.307Z",
-      "lastActivityHebrew": "לפני 9 שעות",
+      "lastActivityHebrew": "לפני 14 שעות",
       "size": "614M",
       "isLive": false,
       "liveUrl": null,
@@ -196,7 +196,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-09T12:49:37.814Z",
-      "lastActivityHebrew": "לפני 21 שעות",
+      "lastActivityHebrew": "אתמול",
       "size": "3.4G",
       "isLive": false,
       "liveUrl": null,
@@ -322,10 +322,10 @@
       "accentColor": "#7a8a3a",
       "screenshot": null,
       "stack": "Unknown",
-      "status": "paused",
+      "status": "archive",
       "subStatus": null,
       "lastActivity": "2026-11-10T10:38:50.042Z",
-      "lastActivityHebrew": "לפני 0 חודשים",
+      "lastActivityHebrew": "לפני חודש",
       "size": "115M",
       "isLive": false,
       "liveUrl": null,
