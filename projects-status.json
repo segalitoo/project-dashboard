@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T14:36:29.115Z",
+  "lastUpdated": "2026-12-10T18:27:47.806Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -44,6 +44,46 @@
       "lastSession": null
     },
     {
+      "name": "page-library",
+      "humanName": "page-library",
+      "tagline": "HTML/CSS/JS",
+      "longDescription": "פרוייקט ב-HTML/CSS/JS",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#1a4d4d",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-10T18:27:41.047Z",
+      "lastActivityHebrew": "הרגע",
+      "size": "5.0G",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
+          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
+        },
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
+          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
+        "lastActivity": "2026-12-10T18:27:41.047Z",
+        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
+      }
+    },
+    {
       "name": "ran-portfolio",
       "humanName": "פורטפוליו אישי",
       "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
@@ -57,7 +97,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T13:15:20.000Z",
-      "lastActivityHebrew": "לפני שעה",
+      "lastActivityHebrew": "לפני 5 שעות",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -65,11 +105,11 @@
       "source": "both",
       "hasGit": true,
       "git": {
-        "branch": "inhouse-g5",
-        "lastCommitRelative": "81 minutes ago",
+        "branch": "main",
+        "lastCommitRelative": "5 hours ago",
         "lastCommitMessage": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift",
         "lastCommitDate": "2026-12-10 15:15:20 +0200",
-        "lastCommitHebrew": "לפני שעה",
+        "lastCommitHebrew": "לפני 5 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -117,7 +157,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T02:40:33.706Z",
-      "lastActivityHebrew": "לפני 11 שעות",
+      "lastActivityHebrew": "לפני 15 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -167,7 +207,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T00:35:08.307Z",
-      "lastActivityHebrew": "לפני 14 שעות",
+      "lastActivityHebrew": "לפני 17 שעות",
       "size": "614M",
       "isLive": false,
       "liveUrl": null,
@@ -180,46 +220,6 @@
         "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
         "lastActivity": "2026-12-10T00:35:08.307Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
-      }
-    },
-    {
-      "name": "page-library",
-      "humanName": "page-library",
-      "tagline": "HTML/CSS/JS",
-      "longDescription": "פרוייקט ב-HTML/CSS/JS",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#1a4d4d",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-09T12:49:37.814Z",
-      "lastActivityHebrew": "אתמול",
-      "size": "3.4G",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
-          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
-        },
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
-          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-09T12:49:37.814Z",
-        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
       }
     },
     {
