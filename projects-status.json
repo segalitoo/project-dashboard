@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T00:16:40.025Z",
+  "lastUpdated": "2026-12-11T13:08:49.293Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -44,46 +44,6 @@
       "lastSession": null
     },
     {
-      "name": "page-library",
-      "humanName": "page-library",
-      "tagline": "HTML/CSS/JS",
-      "longDescription": "פרוייקט ב-HTML/CSS/JS",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#1a4d4d",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-10T23:17:41.775Z",
-      "lastActivityHebrew": "לפני 58 דקות",
-      "size": "5.0G",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
-          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
-        },
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
-          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-10T23:17:41.775Z",
-        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
-      }
-    },
-    {
       "name": "brand-system",
       "humanName": "brand-system",
       "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
@@ -96,8 +56,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-10T19:01:09.073Z",
-      "lastActivityHebrew": "לפני 5 שעות",
+      "lastActivity": "2026-12-11T10:25:52.568Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -129,8 +89,48 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-12-10T19:01:09.073Z",
+        "lastActivity": "2026-12-11T10:25:52.568Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+      }
+    },
+    {
+      "name": "page-library",
+      "humanName": "page-library",
+      "tagline": "HTML/CSS/JS",
+      "longDescription": "פרוייקט ב-HTML/CSS/JS",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#1a4d4d",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-10T23:17:41.775Z",
+      "lastActivityHebrew": "לפני 13 שעות",
+      "size": "5.0G",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
+          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
+        },
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
+          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
+        "lastActivity": "2026-12-10T23:17:41.775Z",
+        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
       }
     },
     {
@@ -147,7 +147,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T13:15:20.000Z",
-      "lastActivityHebrew": "לפני 11 שעות",
+      "lastActivityHebrew": "לפני 23 שעות",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -156,10 +156,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "11 hours ago",
+        "lastCommitRelative": "24 hours ago",
         "lastCommitMessage": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift",
         "lastCommitDate": "2026-12-10 15:15:20 +0200",
-        "lastCommitHebrew": "לפני 11 שעות",
+        "lastCommitHebrew": "לפני 23 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -207,7 +207,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T00:35:08.307Z",
-      "lastActivityHebrew": "לפני 23 שעות",
+      "lastActivityHebrew": "אתמול",
       "size": "614M",
       "isLive": false,
       "liveUrl": null,
@@ -503,7 +503,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "2 months ago",
+        "lastCommitRelative": "3 months ago",
         "lastCommitMessage": "Cut answer time roughly in half and remove fake offline answers",
         "lastCommitDate": "2026-09-27 16:50:02 +0300",
         "lastCommitHebrew": "לפני 2 חודשים",
