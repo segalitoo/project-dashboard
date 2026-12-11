@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T18:27:47.806Z",
+  "lastUpdated": "2026-12-11T00:16:40.025Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-10T18:27:41.047Z",
-      "lastActivityHebrew": "הרגע",
+      "lastActivity": "2026-12-10T23:17:41.775Z",
+      "lastActivityHebrew": "לפני 58 דקות",
       "size": "5.0G",
       "isLive": false,
       "liveUrl": null,
@@ -79,8 +79,58 @@
       ],
       "lastSession": {
         "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-10T18:27:41.047Z",
+        "lastActivity": "2026-12-10T23:17:41.775Z",
         "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
+      }
+    },
+    {
+      "name": "brand-system",
+      "humanName": "brand-system",
+      "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
+      "longDescription": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#8b3a8e",
+      "screenshot": null,
+      "stack": "Node.js",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-10T19:01:09.073Z",
+      "lastActivityHebrew": "לפני 5 שעות",
+      "size": "452K",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/crafel-design-system",
+      "source": "local",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "4 months ago",
+        "lastCommitMessage": "Scope the dark theme class hook to :root",
+        "lastCommitDate": "2026-08-10 02:31:59 +0300",
+        "lastCommitHebrew": "לפני כחצי שנה",
+        "isDirty": false,
+        "changedFiles": 0
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Scope the dark theme class hook to :root"
+        },
+        {
+          "type": "commit",
+          "text": "docs: add example-page.html, a full Crafel sample page"
+        },
+        {
+          "type": "commit",
+          "text": "Crafel footer: add breathing space around the slash separator"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
+        "lastActivity": "2026-12-10T19:01:09.073Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
     {
@@ -97,7 +147,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T13:15:20.000Z",
-      "lastActivityHebrew": "לפני 5 שעות",
+      "lastActivityHebrew": "לפני 11 שעות",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -106,10 +156,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "5 hours ago",
+        "lastCommitRelative": "11 hours ago",
         "lastCommitMessage": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift",
         "lastCommitDate": "2026-12-10 15:15:20 +0200",
-        "lastCommitHebrew": "לפני 5 שעות",
+        "lastCommitHebrew": "לפני 11 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -144,56 +194,6 @@
       }
     },
     {
-      "name": "brand-system",
-      "humanName": "brand-system",
-      "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
-      "longDescription": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#8b3a8e",
-      "screenshot": null,
-      "stack": "Node.js",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-10T02:40:33.706Z",
-      "lastActivityHebrew": "לפני 15 שעות",
-      "size": "452K",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/crafel-design-system",
-      "source": "local",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "4 months ago",
-        "lastCommitMessage": "Scope the dark theme class hook to :root",
-        "lastCommitDate": "2026-08-10 02:31:59 +0300",
-        "lastCommitHebrew": "לפני כחצי שנה",
-        "isDirty": false,
-        "changedFiles": 0
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Scope the dark theme class hook to :root"
-        },
-        {
-          "type": "commit",
-          "text": "docs: add example-page.html, a full Crafel sample page"
-        },
-        {
-          "type": "commit",
-          "text": "Crafel footer: add breathing space around the slash separator"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-12-10T02:40:33.706Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
-      }
-    },
-    {
       "name": "Company",
       "humanName": "Company",
       "tagline": "Unknown",
@@ -207,7 +207,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T00:35:08.307Z",
-      "lastActivityHebrew": "לפני 17 שעות",
+      "lastActivityHebrew": "לפני 23 שעות",
       "size": "614M",
       "isLive": false,
       "liveUrl": null,
@@ -236,7 +236,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-08T19:05:30.729Z",
-      "lastActivityHebrew": "אתמול",
+      "lastActivityHebrew": "שלשום",
       "size": "434M",
       "isLive": false,
       "liveUrl": null,
