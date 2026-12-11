@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T13:08:49.293Z",
+  "lastUpdated": "2026-12-11T16:09:09.058Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -44,6 +44,35 @@
       "lastSession": null
     },
     {
+      "name": "Company",
+      "humanName": "Company",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#b85f5f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-11T15:20:47.751Z",
+      "lastActivityHebrew": "לפני 48 דקות",
+      "size": "614M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
+        "lastActivity": "2026-12-11T15:20:47.751Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
+      }
+    },
+    {
       "name": "brand-system",
       "humanName": "brand-system",
       "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
@@ -57,7 +86,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-11T10:25:52.568Z",
-      "lastActivityHebrew": "לפני 2 שעות",
+      "lastActivityHebrew": "לפני 5 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -107,7 +136,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T23:17:41.775Z",
-      "lastActivityHebrew": "לפני 13 שעות",
+      "lastActivityHebrew": "לפני 16 שעות",
       "size": "5.0G",
       "isLive": false,
       "liveUrl": null,
@@ -147,7 +176,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T13:15:20.000Z",
-      "lastActivityHebrew": "לפני 23 שעות",
+      "lastActivityHebrew": "אתמול",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -156,10 +185,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "24 hours ago",
+        "lastCommitRelative": "27 hours ago",
         "lastCommitMessage": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift",
         "lastCommitDate": "2026-12-10 15:15:20 +0200",
-        "lastCommitHebrew": "לפני 23 שעות",
+        "lastCommitHebrew": "אתמול",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -191,35 +220,6 @@
         "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
         "lastActivity": "2026-11-13T23:05:07.620Z",
         "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
-      }
-    },
-    {
-      "name": "Company",
-      "humanName": "Company",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#b85f5f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-10T00:35:08.307Z",
-      "lastActivityHebrew": "אתמול",
-      "size": "614M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-10T00:35:08.307Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
     {
