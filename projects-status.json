@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T10:57:07.906Z",
+  "lastUpdated": "2026-12-12T13:57:28.339Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-12T10:56:33.713Z",
-      "lastActivityHebrew": "הרגע",
-      "size": "5.3G",
+      "lastActivity": "2026-12-12T13:47:08.661Z",
+      "lastActivityHebrew": "לפני 10 דקות",
+      "size": "5.8G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -79,7 +79,7 @@
       ],
       "lastSession": {
         "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-12T10:56:33.713Z",
+        "lastActivity": "2026-12-12T13:47:08.661Z",
         "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
       }
     },
@@ -97,7 +97,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-12T01:48:45.321Z",
-      "lastActivityHebrew": "לפני 9 שעות",
+      "lastActivityHebrew": "לפני 12 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -147,7 +147,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-11T15:20:47.751Z",
-      "lastActivityHebrew": "לפני 19 שעות",
+      "lastActivityHebrew": "לפני 22 שעות",
       "size": "614M",
       "isLive": false,
       "liveUrl": null,
@@ -176,7 +176,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T13:15:20.000Z",
-      "lastActivityHebrew": "אתמול",
+      "lastActivityHebrew": "שלשום",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -188,7 +188,7 @@
         "lastCommitRelative": "2 days ago",
         "lastCommitMessage": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift",
         "lastCommitDate": "2026-12-10 15:15:20 +0200",
-        "lastCommitHebrew": "אתמול",
+        "lastCommitHebrew": "שלשום",
         "isDirty": false,
         "changedFiles": 0
       },
