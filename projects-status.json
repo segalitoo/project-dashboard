@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T19:58:08.688Z",
+  "lastUpdated": "2026-12-12T22:58:41.246Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-12T18:51:14.054Z",
+      "lastActivity": "2026-12-12T21:52:00.844Z",
       "lastActivityHebrew": "לפני שעה",
-      "size": "5.9G",
+      "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -79,7 +79,7 @@
       ],
       "lastSession": {
         "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-12T18:51:14.054Z",
+        "lastActivity": "2026-12-12T21:52:00.844Z",
         "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
       }
     },
@@ -97,7 +97,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-12T01:48:45.321Z",
-      "lastActivityHebrew": "לפני 18 שעות",
+      "lastActivityHebrew": "לפני 21 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -696,7 +696,7 @@
       "status": "archive",
       "subStatus": null,
       "lastActivity": "2026-09-13T20:46:26.630Z",
-      "lastActivityHebrew": "לפני 2 חודשים",
+      "lastActivityHebrew": "לפני 3 חודשים",
       "size": "725M",
       "isLive": true,
       "liveUrl": "https://zoom-for-kids.vercel.app",
