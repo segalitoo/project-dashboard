@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T16:57:48.052Z",
+  "lastUpdated": "2026-12-12T19:58:08.688Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 62,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-12T16:11:08.825Z",
-      "lastActivityHebrew": "לפני 46 דקות",
-      "size": "5.8G",
+      "lastActivity": "2026-12-12T18:51:14.054Z",
+      "lastActivityHebrew": "לפני שעה",
+      "size": "5.9G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -79,7 +79,7 @@
       ],
       "lastSession": {
         "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-12T16:11:08.825Z",
+        "lastActivity": "2026-12-12T18:51:14.054Z",
         "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
       }
     },
@@ -97,7 +97,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-12T01:48:45.321Z",
-      "lastActivityHebrew": "לפני 15 שעות",
+      "lastActivityHebrew": "לפני 18 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -236,7 +236,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-08T19:05:30.729Z",
-      "lastActivityHebrew": "לפני 3 ימים",
+      "lastActivityHebrew": "לפני 4 ימים",
       "size": "434M",
       "isLive": false,
       "liveUrl": null,
