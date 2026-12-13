@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-12T22:58:41.246Z",
+  "lastUpdated": "2026-12-13T06:46:40.648Z",
   "lastUpdatedHebrew": "הרגע",
-  "projectCount": 62,
+  "projectCount": 61,
   "counts": {
     "live": 1,
     "building": 5,
     "paused": 1,
     "archive": 23,
-    "idea": 32
+    "idea": 31
   },
   "projects": [
     {
@@ -44,46 +44,6 @@
       "lastSession": null
     },
     {
-      "name": "page-library",
-      "humanName": "page-library",
-      "tagline": "HTML/CSS/JS",
-      "longDescription": "פרוייקט ב-HTML/CSS/JS",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#1a4d4d",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-12T21:52:00.844Z",
-      "lastActivityHebrew": "לפני שעה",
-      "size": "6.0G",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
-          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
-        },
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
-          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
-        "lastActivity": "2026-12-12T21:52:00.844Z",
-        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
-      }
-    },
-    {
       "name": "brand-system",
       "humanName": "brand-system",
       "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
@@ -96,8 +56,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-12T01:48:45.321Z",
-      "lastActivityHebrew": "לפני 21 שעות",
+      "lastActivity": "2026-12-13T04:56:25.914Z",
+      "lastActivityHebrew": "לפני שעה",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -129,8 +89,48 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-12-12T01:48:45.321Z",
+        "lastActivity": "2026-12-13T04:56:25.914Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+      }
+    },
+    {
+      "name": "page-library",
+      "humanName": "page-library",
+      "tagline": "HTML/CSS/JS",
+      "longDescription": "פרוייקט ב-HTML/CSS/JS",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#1a4d4d",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-13T00:02:32.264Z",
+      "lastActivityHebrew": "לפני 6 שעות",
+      "size": "6.0G",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
+          "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6"
+        },
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
+          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "13c53fd4-b9ba-46f2-a72c-617841a3c5b6",
+        "lastActivity": "2026-12-13T00:02:32.264Z",
+        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
       }
     },
     {
@@ -185,7 +185,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "2 days ago",
+        "lastCommitRelative": "3 days ago",
         "lastCommitMessage": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift",
         "lastCommitDate": "2026-12-10 15:15:20 +0200",
         "lastCommitHebrew": "שלשום",
@@ -1502,31 +1502,6 @@
       "lastActivity": null,
       "lastActivityHebrew": "",
       "size": "8.4M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": null
-    },
-    {
-      "name": "Sahara",
-      "humanName": "Sahara",
-      "tagline": "TypeScript + React 19 + Vite",
-      "longDescription": "פרוייקט ב-TypeScript + React 19 + Vite",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#a87432",
-      "screenshot": null,
-      "stack": "TypeScript + React 19 + Vite",
-      "status": "idea",
-      "subStatus": null,
-      "lastActivity": null,
-      "lastActivityHebrew": "",
-      "size": "134M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
