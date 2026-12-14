@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T05:21:39.929Z",
+  "lastUpdated": "2026-12-14T17:36:39.297Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 63,
   "counts": {
@@ -44,35 +44,6 @@
       "lastSession": null
     },
     {
-      "name": "Company",
-      "humanName": "Company",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#b85f5f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-13T22:50:37.771Z",
-      "lastActivityHebrew": "לפני 6 שעות",
-      "size": "614M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-13T22:50:37.771Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
-      }
-    },
-    {
       "name": "brand-system",
       "humanName": "brand-system",
       "tagline": "Crafel studio design system: cobalt + coral tokens, components, brand assets, and tone of voice. Shared across all studio products.",
@@ -85,8 +56,8 @@
       "stack": "Node.js",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-13T04:56:25.914Z",
-      "lastActivityHebrew": "אתמול",
+      "lastActivity": "2026-12-14T07:51:15.723Z",
+      "lastActivityHebrew": "לפני 9 שעות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -118,8 +89,37 @@
       ],
       "lastSession": {
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
-        "lastActivity": "2026-12-13T04:56:25.914Z",
+        "lastActivity": "2026-12-14T07:51:15.723Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+      }
+    },
+    {
+      "name": "Company",
+      "humanName": "Company",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#b85f5f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-14T07:47:12.331Z",
+      "lastActivityHebrew": "לפני 9 שעות",
+      "size": "614M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": {
+        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
+        "lastActivity": "2026-12-14T07:47:12.331Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
     {
@@ -176,7 +176,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-10T13:15:20.000Z",
-      "lastActivityHebrew": "לפני 3 ימים",
+      "lastActivityHebrew": "לפני 4 ימים",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -188,7 +188,7 @@
         "lastCommitRelative": "4 days ago",
         "lastCommitMessage": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift",
         "lastCommitDate": "2026-12-10 15:15:20 +0200",
-        "lastCommitHebrew": "לפני 3 ימים",
+        "lastCommitHebrew": "לפני 4 ימים",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -1676,7 +1676,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "966M",
+      "size": "972M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1901,7 +1901,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "727M",
+      "size": "772M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
