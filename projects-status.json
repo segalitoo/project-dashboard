@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T18:23:55.590Z",
+  "lastUpdated": "2026-12-16T21:24:50.309Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 64,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-14T21:14:10.000Z",
-      "lastActivityHebrew": "אתמול",
+      "lastActivityHebrew": "שלשום",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -69,7 +69,7 @@
         "lastCommitRelative": "2 days ago",
         "lastCommitMessage": "Hero drift: remove the TradersMood chart frame (g3-chart) from every view",
         "lastCommitDate": "2026-12-14 23:14:10 +0200",
-        "lastCommitHebrew": "אתמול",
+        "lastCommitHebrew": "שלשום",
         "isDirty": false,
         "changedFiles": 0
       },
