@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T09:10:11.059Z",
+  "lastUpdated": "2026-12-18T04:19:55.971Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 64,
   "counts": {
@@ -24,7 +24,7 @@
       "status": "live",
       "subStatus": null,
       "lastActivity": "2026-04-21T22:36:34Z",
-      "lastActivityHebrew": "לפני 7 חודשים",
+      "lastActivityHebrew": "לפני 8 חודשים",
       "size": "cloud",
       "isLive": true,
       "liveUrl": "https://spotted-tau.vercel.app",
@@ -36,7 +36,7 @@
         "lastCommitRelative": "",
         "lastCommitMessage": "",
         "lastCommitDate": "2026-04-21T22:36:34Z",
-        "lastCommitHebrew": "לפני 7 חודשים",
+        "lastCommitHebrew": "לפני 8 חודשים",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-14T21:14:10.000Z",
-      "lastActivityHebrew": "שלשום",
+      "lastActivityHebrew": "לפני 3 ימים",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -69,7 +69,7 @@
         "lastCommitRelative": "3 days ago",
         "lastCommitMessage": "Hero drift: remove the TradersMood chart frame (g3-chart) from every view",
         "lastCommitDate": "2026-12-14 23:14:10 +0200",
-        "lastCommitHebrew": "שלשום",
+        "lastCommitHebrew": "לפני 3 ימים",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -196,7 +196,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-13T00:02:32.264Z",
-      "lastActivityHebrew": "לפני 4 ימים",
+      "lastActivityHebrew": "לפני 5 ימים",
       "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
@@ -755,7 +755,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "3 months ago",
+        "lastCommitRelative": "4 months ago",
         "lastCommitMessage": "merge: payoneer batch, studio plans, dev launch config",
         "lastCommitDate": "2026-09-04 02:16:05 +0300",
         "lastCommitHebrew": "לפני 3 חודשים",
@@ -801,7 +801,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "3 months ago",
+        "lastCommitRelative": "4 months ago",
         "lastCommitMessage": "merge: brand-aware studio inputs and Crafel design system",
         "lastCommitDate": "2026-09-04 02:15:10 +0300",
         "lastCommitHebrew": "לפני 3 חודשים",
@@ -884,7 +884,7 @@
       "status": "archive",
       "subStatus": null,
       "lastActivity": "2026-08-19T21:44:49.000Z",
-      "lastActivityHebrew": "לפני 3 חודשים",
+      "lastActivityHebrew": "לפני כחצי שנה",
       "size": "1.4M",
       "isLive": false,
       "liveUrl": null,
@@ -896,7 +896,7 @@
         "lastCommitRelative": "4 months ago",
         "lastCommitMessage": "Add Scene 02 \"Blue Wave\" storyboard and restore the director subagent",
         "lastCommitDate": "2026-08-20 00:44:49 +0300",
-        "lastCommitHebrew": "לפני 3 חודשים",
+        "lastCommitHebrew": "לפני כחצי שנה",
         "isDirty": true,
         "changedFiles": 1
       },
