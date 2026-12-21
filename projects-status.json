@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T17:14:30.216Z",
+  "lastUpdated": "2026-12-21T20:14:53.005Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 64,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-21T08:43:10.000Z",
-      "lastActivityHebrew": "לפני 8 שעות",
+      "lastActivityHebrew": "לפני 11 שעות",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -66,10 +66,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "9 hours ago",
+        "lastCommitRelative": "12 hours ago",
         "lastCommitMessage": "Remove the 5 unused g3-chart hero drift images",
         "lastCommitDate": "2026-12-21 10:43:10 +0200",
-        "lastCommitHebrew": "לפני 8 שעות",
+        "lastCommitHebrew": "לפני 11 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
