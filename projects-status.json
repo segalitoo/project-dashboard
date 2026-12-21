@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T08:12:58.181Z",
+  "lastUpdated": "2026-12-21T11:13:40.219Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 64,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-14T21:14:10.000Z",
-      "lastActivityHebrew": "לפני 6 ימים",
+      "lastActivity": "2026-12-21T08:43:10.000Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -65,15 +65,19 @@
       "source": "both",
       "hasGit": true,
       "git": {
-        "branch": "main",
-        "lastCommitRelative": "6 days ago",
-        "lastCommitMessage": "Hero drift: remove the TradersMood chart frame (g3-chart) from every view",
-        "lastCommitDate": "2026-12-14 23:14:10 +0200",
-        "lastCommitHebrew": "לפני 6 ימים",
+        "branch": "drop-chart-files",
+        "lastCommitRelative": "3 hours ago",
+        "lastCommitMessage": "Remove the 5 unused g3-chart hero drift images",
+        "lastCommitDate": "2026-12-21 10:43:10 +0200",
+        "lastCommitHebrew": "לפני 2 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
       "recentActions": [
+        {
+          "type": "commit",
+          "text": "Remove the 5 unused g3-chart hero drift images"
+        },
         {
           "type": "commit",
           "text": "Hero drift: remove the TradersMood chart frame (g3-chart) from every view"
@@ -81,10 +85,6 @@
         {
           "type": "commit",
           "text": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift"
-        },
-        {
-          "type": "commit",
-          "text": "Restore 46vw sizes on the two G3 images (still two-up)"
         },
         {
           "type": "chat",
@@ -1726,7 +1726,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "606M",
+      "size": "636M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1851,7 +1851,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "1.6G",
+      "size": "3.4G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
