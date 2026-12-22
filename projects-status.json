@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-22T10:46:49.856Z",
+  "lastUpdated": "2026-12-22T13:47:10.459Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 65,
   "counts": {
     "live": 1,
-    "building": 1,
-    "paused": 4,
-    "archive": 24,
-    "idea": 35
+    "building": 2,
+    "paused": 3,
+    "archive": 23,
+    "idea": 36
   },
   "projects": [
     {
@@ -44,6 +44,66 @@
       "lastSession": null
     },
     {
+      "name": "Ideas",
+      "humanName": "Ideas",
+      "tagline": "ניצוץ · לתפוס רעיונות לפני שהם בורחים",
+      "longDescription": "ניצוץ · לתפוס רעיונות לפני שהם בורחים",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#a87432",
+      "screenshot": null,
+      "stack": "TypeScript + React 18 + Vite + Supabase",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-22T11:16:48.277Z",
+      "lastActivityHebrew": "לפני 2 שעות",
+      "size": "166M",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/nitzotz",
+      "source": "local",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "3 hours ago",
+        "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
+        "lastCommitDate": "2026-12-22 13:13:54 +0200",
+        "lastCommitHebrew": "לפני 2 שעות",
+        "isDirty": false,
+        "changedFiles": 0
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Widget: show only the forgotten idea, drop streak and week bars"
+        },
+        {
+          "type": "commit",
+          "text": "iPhone widget: Scriptable script, personal widget key and in-app setup"
+        },
+        {
+          "type": "commit",
+          "text": "Fix sign-in in the installed iOS app with a one-time session handoff"
+        },
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…",
+          "sessionId": "6c195535-0dca-4a9e-be9a-642a276d6678"
+        },
+        {
+          "type": "chat",
+          "text": "good exampke to add to taste skill:",
+          "sessionId": "08d0827c-bef2-48f1-9d43-4c4217502b5d"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "6c195535-0dca-4a9e-be9a-642a276d6678",
+        "lastActivity": "2026-12-22T11:16:48.277Z",
+        "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
+      }
+    },
+    {
       "name": "ran-portfolio",
       "humanName": "פורטפוליו אישי",
       "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
@@ -66,7 +126,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "26 hours ago",
+        "lastCommitRelative": "29 hours ago",
         "lastCommitMessage": "Remove the 5 unused g3-chart hero drift images",
         "lastCommitDate": "2026-12-21 10:43:10 +0200",
         "lastCommitHebrew": "אתמול",
@@ -126,7 +186,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "4 months ago",
+        "lastCommitRelative": "5 months ago",
         "lastCommitMessage": "Scope the dark theme class hook to :root",
         "lastCommitDate": "2026-08-10 02:31:59 +0300",
         "lastCommitHebrew": "לפני כחצי שנה",
@@ -151,35 +211,6 @@
         "sessionId": "5d7fa4c2-6263-4ac9-839a-688e2e92109f",
         "lastActivity": "2026-12-14T07:51:15.723Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
-      }
-    },
-    {
-      "name": "Company",
-      "humanName": "Company",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#b85f5f",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "paused",
-      "subStatus": null,
-      "lastActivity": "2026-12-14T07:47:12.331Z",
-      "lastActivityHebrew": "השבוע",
-      "size": "614M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [],
-      "lastSession": {
-        "sessionId": "84822012-99de-4874-b6b7-c6c501abf6c5",
-        "lastActivity": "2026-12-14T07:47:12.331Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.0/skills/b…"
       }
     },
     {
@@ -249,66 +280,6 @@
         "sessionId": "c5162eb2-dc00-4b11-8370-0c6e47ce861b",
         "lastActivity": "2026-12-08T19:05:30.729Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
-      }
-    },
-    {
-      "name": "Ideas",
-      "humanName": "Ideas",
-      "tagline": "ניצוץ · לתפוס רעיונות לפני שהם בורחים",
-      "longDescription": "ניצוץ · לתפוס רעיונות לפני שהם בורחים",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#a87432",
-      "screenshot": null,
-      "stack": "TypeScript + React 18 + Vite + Supabase",
-      "status": "archive",
-      "subStatus": null,
-      "lastActivity": "2026-11-17T05:34:21.841Z",
-      "lastActivityHebrew": "לפני חודש",
-      "size": "166M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/nitzotz",
-      "source": "local",
-      "hasGit": true,
-      "git": {
-        "branch": "feat/iphone-widget",
-        "lastCommitRelative": "3 months ago",
-        "lastCommitMessage": "Fix sign-in in the installed iOS app with a one-time session handoff",
-        "lastCommitDate": "2026-09-25 00:50:40 +0300",
-        "lastCommitHebrew": "לפני 2 חודשים",
-        "isDirty": true,
-        "changedFiles": 5
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Fix sign-in in the installed iOS app with a one-time session handoff"
-        },
-        {
-          "type": "commit",
-          "text": "Connect the dots: AI digest, related ideas and near-duplicates"
-        },
-        {
-          "type": "commit",
-          "text": "Photo to idea"
-        },
-        {
-          "type": "chat",
-          "text": "good exampke to add to taste skill:",
-          "sessionId": "08d0827c-bef2-48f1-9d43-4c4217502b5d"
-        },
-        {
-          "type": "chat",
-          "text": "[Request interrupted by user]",
-          "sessionId": "071cbb82-ca5d-4b36-ad2c-354cd77a8977"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "08d0827c-bef2-48f1-9d43-4c4217502b5d",
-        "lastActivity": "2026-11-17T05:34:21.841Z",
-        "summary": "good exampke to add to taste skill:"
       }
     },
     {
@@ -453,7 +424,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "4 months ago",
+        "lastCommitRelative": "5 months ago",
         "lastCommitMessage": "Scope the dark theme class hook to :root",
         "lastCommitDate": "2026-08-10 02:31:59 +0300",
         "lastCommitHebrew": "לפני כחצי שנה",
@@ -613,7 +584,7 @@
       "hasGit": true,
       "git": {
         "branch": "redesign/drafting-table",
-        "lastCommitRelative": "4 months ago",
+        "lastCommitRelative": "5 months ago",
         "lastCommitMessage": "Add dev server launch config",
         "lastCommitDate": "2026-08-10 02:31:53 +0300",
         "lastCommitHebrew": "לפני כחצי שנה",
@@ -705,7 +676,7 @@
       "hasGit": true,
       "git": {
         "branch": "claude/add-claude-documentation-gFq7q",
-        "lastCommitRelative": "4 months ago",
+        "lastCommitRelative": "5 months ago",
         "lastCommitMessage": "Ignore packaged zips and agent worktree scratch",
         "lastCommitDate": "2026-08-10 02:31:44 +0300",
         "lastCommitHebrew": "לפני כחצי שנה",
@@ -1010,7 +981,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "4 months ago",
+        "lastCommitRelative": "5 months ago",
         "lastCommitMessage": "Add CLAUDE.md",
         "lastCommitDate": "2026-08-10 02:27:56 +0300",
         "lastCommitHebrew": "לפני כחצי שנה",
@@ -1377,6 +1348,31 @@
       "lastActivity": null,
       "lastActivityHebrew": "",
       "size": "40K",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
+      "name": "Company",
+      "humanName": "Company",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#b85f5f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "idea",
+      "subStatus": null,
+      "lastActivity": null,
+      "lastActivityHebrew": "",
+      "size": "618M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1876,7 +1872,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "5.6G",
+      "size": "6.6G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
