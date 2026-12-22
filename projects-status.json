@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T13:47:10.459Z",
+  "lastUpdated": "2026-12-22T16:47:32.950Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 65,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-22T11:16:48.277Z",
-      "lastActivityHebrew": "לפני 2 שעות",
+      "lastActivityHebrew": "לפני 5 שעות",
       "size": "166M",
       "isLive": false,
       "liveUrl": null,
@@ -66,10 +66,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "3 hours ago",
+        "lastCommitRelative": "6 hours ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
-        "lastCommitHebrew": "לפני 2 שעות",
+        "lastCommitHebrew": "לפני 5 שעות",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -126,7 +126,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "29 hours ago",
+        "lastCommitRelative": "32 hours ago",
         "lastCommitMessage": "Remove the 5 unused g3-chart hero drift images",
         "lastCommitDate": "2026-12-21 10:43:10 +0200",
         "lastCommitHebrew": "אתמול",
@@ -1372,7 +1372,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "618M",
+      "size": "619M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1872,7 +1872,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "6.6G",
+      "size": "6.7G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
