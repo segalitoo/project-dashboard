@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-22T07:46:29.174Z",
+  "lastUpdated": "2026-12-22T10:46:49.856Z",
   "lastUpdatedHebrew": "הרגע",
-  "projectCount": 64,
+  "projectCount": 65,
   "counts": {
     "live": 1,
     "building": 1,
     "paused": 4,
     "archive": 24,
-    "idea": 34
+    "idea": 35
   },
   "projects": [
     {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-21T08:43:10.000Z",
-      "lastActivityHebrew": "לפני 23 שעות",
+      "lastActivityHebrew": "אתמול",
       "size": "644M",
       "isLive": false,
       "liveUrl": null,
@@ -66,10 +66,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "23 hours ago",
+        "lastCommitRelative": "26 hours ago",
         "lastCommitMessage": "Remove the 5 unused g3-chart hero drift images",
         "lastCommitDate": "2026-12-21 10:43:10 +0200",
-        "lastCommitHebrew": "לפני 23 שעות",
+        "lastCommitHebrew": "אתמול",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -266,20 +266,20 @@
       "subStatus": null,
       "lastActivity": "2026-11-17T05:34:21.841Z",
       "lastActivityHebrew": "לפני חודש",
-      "size": "165M",
+      "size": "166M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": "https://github.com/segalitoo/nitzotz",
       "source": "local",
       "hasGit": true,
       "git": {
-        "branch": "main",
+        "branch": "feat/iphone-widget",
         "lastCommitRelative": "3 months ago",
         "lastCommitMessage": "Fix sign-in in the installed iOS app with a one-time session handoff",
         "lastCommitDate": "2026-09-25 00:50:40 +0300",
         "lastCommitHebrew": "לפני 2 חודשים",
-        "isDirty": false,
-        "changedFiles": 0
+        "isDirty": true,
+        "changedFiles": 5
       },
       "recentActions": [
         {
@@ -1726,7 +1726,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "752M",
+      "size": "753M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1837,6 +1837,31 @@
       "lastSession": null
     },
     {
+      "name": "ran-job-doorloop",
+      "humanName": "ran-job-doorloop",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#2d5f7f",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "idea",
+      "subStatus": null,
+      "lastActivity": null,
+      "lastActivityHebrew": "",
+      "size": "4.0K",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [],
+      "lastSession": null
+    },
+    {
       "name": "ran-portfolio-orbit-test",
       "humanName": "ran-portfolio-orbit-test",
       "tagline": "Unknown",
@@ -1851,7 +1876,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "4.4G",
+      "size": "5.6G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
