@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T16:01:32.371Z",
+  "lastUpdated": "2026-12-23T19:01:57.867Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 66,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-23T14:54:06.741Z",
-      "lastActivityHebrew": "לפני שעה",
-      "size": "120K",
+      "lastActivity": "2026-12-23T18:51:01.225Z",
+      "lastActivityHebrew": "לפני 10 דקות",
+      "size": "948K",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -74,7 +74,7 @@
       ],
       "lastSession": {
         "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
-        "lastActivity": "2026-12-23T14:54:06.741Z",
+        "lastActivity": "2026-12-23T18:51:01.225Z",
         "summary": "[Request interrupted by user]"
       }
     },
@@ -92,7 +92,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-23T14:48:04.223Z",
-      "lastActivityHebrew": "לפני שעה",
+      "lastActivityHebrew": "לפני 4 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -156,7 +156,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "29 hours ago",
+        "lastCommitRelative": "32 hours ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
         "lastCommitHebrew": "אתמול",
