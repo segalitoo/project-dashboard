@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-23T13:01:10.331Z",
+  "lastUpdated": "2026-12-23T16:01:32.371Z",
   "lastUpdatedHebrew": "הרגע",
-  "projectCount": 65,
+  "projectCount": 66,
   "counts": {
     "live": 1,
-    "building": 2,
+    "building": 3,
     "paused": 3,
     "archive": 23,
     "idea": 36
@@ -44,6 +44,96 @@
       "lastSession": null
     },
     {
+      "name": "3d",
+      "humanName": "3d",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#3d5a3d",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-23T14:54:06.741Z",
+      "lastActivityHebrew": "לפני שעה",
+      "size": "120K",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [
+        {
+          "type": "chat",
+          "text": "[Request interrupted by user]",
+          "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
+        "lastActivity": "2026-12-23T14:54:06.741Z",
+        "summary": "[Request interrupted by user]"
+      }
+    },
+    {
+      "name": "ran-portfolio",
+      "humanName": "פורטפוליו אישי",
+      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
+      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
+      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "notes": null,
+      "category": "Portfolio",
+      "accentColor": "#3a4a6b",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-23T14:48:04.223Z",
+      "lastActivityHebrew": "לפני שעה",
+      "size": "1.3G",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
+      "source": "both",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "2 days ago",
+        "lastCommitMessage": "Remove the 5 unused g3-chart hero drift images",
+        "lastCommitDate": "2026-12-21 10:43:10 +0200",
+        "lastCommitHebrew": "שלשום",
+        "isDirty": true,
+        "changedFiles": 1
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Remove the 5 unused g3-chart hero drift images"
+        },
+        {
+          "type": "commit",
+          "text": "Hero drift: remove the TradersMood chart frame (g3-chart) from every view"
+        },
+        {
+          "type": "commit",
+          "text": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift"
+        },
+        {
+          "type": "chat",
+          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
+          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "36880e34-f5cd-417c-a485-7be349ee8a9e",
+        "lastActivity": "2026-12-23T14:48:04.223Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/s…"
+      }
+    },
+    {
       "name": "Ideas",
       "humanName": "Ideas",
       "tagline": "ניצוץ · לתפוס רעיונות לפני שהם בורחים",
@@ -66,7 +156,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "26 hours ago",
+        "lastCommitRelative": "29 hours ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
         "lastCommitHebrew": "אתמול",
@@ -101,66 +191,6 @@
         "sessionId": "6c195535-0dca-4a9e-be9a-642a276d6678",
         "lastActivity": "2026-12-22T11:16:48.277Z",
         "summary": "<system-reminder>\nThe user started this session without choosing a project folder, so your working directory is a scratc…"
-      }
-    },
-    {
-      "name": "ran-portfolio",
-      "humanName": "פורטפוליו אישי",
-      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
-      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
-      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
-      "notes": null,
-      "category": "Portfolio",
-      "accentColor": "#3a4a6b",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-21T08:43:10.000Z",
-      "lastActivityHebrew": "שלשום",
-      "size": "644M",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "2 days ago",
-        "lastCommitMessage": "Remove the 5 unused g3-chart hero drift images",
-        "lastCommitDate": "2026-12-21 10:43:10 +0200",
-        "lastCommitHebrew": "שלשום",
-        "isDirty": false,
-        "changedFiles": 0
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Remove the 5 unused g3-chart hero drift images"
-        },
-        {
-          "type": "commit",
-          "text": "Hero drift: remove the TradersMood chart frame (g3-chart) from every view"
-        },
-        {
-          "type": "commit",
-          "text": "Side projects: Inhouse leads as a feature row; AI systems back to 5f31058 with new image studio line; Inhouse frames and Nadia in the hero drift"
-        },
-        {
-          "type": "chat",
-          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
-          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
-        },
-        {
-          "type": "chat",
-          "text": "Continue from where you left off.",
-          "sessionId": "62949473-9542-4af5-b1f3-c760e5957a96"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03",
-        "lastActivity": "2026-11-13T23:05:07.620Z",
-        "summary": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…"
       }
     },
     {
