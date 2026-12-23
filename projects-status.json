@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T19:01:57.867Z",
+  "lastUpdated": "2026-12-23T22:02:24.117Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 66,
   "counts": {
@@ -56,9 +56,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-23T18:51:01.225Z",
-      "lastActivityHebrew": "לפני 10 דקות",
-      "size": "948K",
+      "lastActivity": "2026-12-23T19:07:11.872Z",
+      "lastActivityHebrew": "לפני 2 שעות",
+      "size": "5.0M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -74,7 +74,7 @@
       ],
       "lastSession": {
         "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
-        "lastActivity": "2026-12-23T18:51:01.225Z",
+        "lastActivity": "2026-12-23T19:07:11.872Z",
         "summary": "[Request interrupted by user]"
       }
     },
@@ -92,7 +92,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-23T14:48:04.223Z",
-      "lastActivityHebrew": "לפני 4 שעות",
+      "lastActivityHebrew": "לפני 7 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -101,7 +101,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "2 days ago",
+        "lastCommitRelative": "3 days ago",
         "lastCommitMessage": "Remove the 5 unused g3-chart hero drift images",
         "lastCommitDate": "2026-12-21 10:43:10 +0200",
         "lastCommitHebrew": "שלשום",
@@ -156,7 +156,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "32 hours ago",
+        "lastCommitRelative": "35 hours ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
         "lastCommitHebrew": "אתמול",
@@ -1202,7 +1202,7 @@
       "status": "archive",
       "subStatus": null,
       "lastActivity": "2026-02-26T21:49:09Z",
-      "lastActivityHebrew": "לפני 9 חודשים",
+      "lastActivityHebrew": "לפני 10 חודשים",
       "size": "cloud",
       "isLive": false,
       "liveUrl": null,
@@ -1214,7 +1214,7 @@
         "lastCommitRelative": "",
         "lastCommitMessage": "",
         "lastCommitDate": "2026-02-26T21:49:09Z",
-        "lastCommitHebrew": "לפני 9 חודשים",
+        "lastCommitHebrew": "לפני 10 חודשים",
         "isDirty": false,
         "changedFiles": 0
       },
