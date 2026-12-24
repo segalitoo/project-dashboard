@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T16:39:53.917Z",
+  "lastUpdated": "2026-12-24T19:40:13.137Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 68,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-24T15:26:21.634Z",
-      "lastActivityHebrew": "לפני שעה",
+      "lastActivity": "2026-12-24T18:51:01.874Z",
+      "lastActivityHebrew": "לפני 49 דקות",
       "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
@@ -73,9 +73,9 @@
         }
       ],
       "lastSession": {
-        "sessionId": "b9015fc0-802e-48b2-8093-277fb2dc4508",
-        "lastActivity": "2026-12-24T15:26:21.634Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+        "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
+        "lastActivity": "2026-12-24T18:51:01.874Z",
+        "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
       }
     },
     {
@@ -92,7 +92,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-24T13:31:44.603Z",
-      "lastActivityHebrew": "לפני 3 שעות",
+      "lastActivityHebrew": "לפני 6 שעות",
       "size": "876M",
       "isLive": false,
       "liveUrl": null,
@@ -127,8 +127,8 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-24T09:05:32.795Z",
-      "lastActivityHebrew": "לפני 7 שעות",
-      "size": "1.4G",
+      "lastActivityHebrew": "לפני 10 שעות",
+      "size": "1.5G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": "https://github.com/segalitoo/ran-portfolio",
@@ -136,10 +136,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "16 hours ago",
+        "lastCommitRelative": "19 hours ago",
         "lastCommitMessage": "Lightbox: hold the page behind an open picture on phones",
         "lastCommitDate": "2026-12-24 02:45:34 +0200",
-        "lastCommitHebrew": "לפני 15 שעות",
+        "lastCommitHebrew": "לפני 18 שעות",
         "isDirty": true,
         "changedFiles": 1
       },
@@ -1597,7 +1597,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "471M",
+      "size": "495M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -2022,7 +2022,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "651M",
+      "size": "705M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
