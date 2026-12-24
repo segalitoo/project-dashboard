@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T11:04:13.559Z",
+  "lastUpdated": "2026-12-24T13:39:33.491Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 67,
   "counts": {
@@ -44,41 +44,6 @@
       "lastSession": null
     },
     {
-      "name": "page-library",
-      "humanName": "page-library",
-      "tagline": "HTML/CSS/JS",
-      "longDescription": "פרוייקט ב-HTML/CSS/JS",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#1a4d4d",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-24T10:53:52.502Z",
-      "lastActivityHebrew": "לפני 10 דקות",
-      "size": "6.0G",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
-          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
-        "lastActivity": "2026-12-24T10:53:52.502Z",
-        "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
-      }
-    },
-    {
       "name": "3d",
       "humanName": "3d",
       "tagline": "Unknown",
@@ -91,9 +56,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-24T09:56:35.984Z",
-      "lastActivityHebrew": "לפני שעה",
-      "size": "709M",
+      "lastActivity": "2026-12-24T13:31:44.603Z",
+      "lastActivityHebrew": "לפני 6 דקות",
+      "size": "876M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -109,8 +74,43 @@
       ],
       "lastSession": {
         "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
-        "lastActivity": "2026-12-24T09:56:35.984Z",
+        "lastActivity": "2026-12-24T13:31:44.603Z",
         "summary": "[Request interrupted by user]"
+      }
+    },
+    {
+      "name": "page-library",
+      "humanName": "page-library",
+      "tagline": "HTML/CSS/JS",
+      "longDescription": "פרוייקט ב-HTML/CSS/JS",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#1a4d4d",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-24T13:31:15.684Z",
+      "lastActivityHebrew": "לפני 8 דקות",
+      "size": "6.0G",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [
+        {
+          "type": "chat",
+          "text": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…",
+          "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "b9015fc0-802e-48b2-8093-277fb2dc4508",
+        "lastActivity": "2026-12-24T13:31:15.684Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
       }
     },
     {
@@ -127,7 +127,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-24T09:05:32.795Z",
-      "lastActivityHebrew": "לפני שעה",
+      "lastActivityHebrew": "לפני 4 שעות",
       "size": "1.4G",
       "isLive": false,
       "liveUrl": null,
@@ -136,10 +136,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "10 hours ago",
+        "lastCommitRelative": "13 hours ago",
         "lastCommitMessage": "Lightbox: hold the page behind an open picture on phones",
         "lastCommitDate": "2026-12-24 02:45:34 +0200",
-        "lastCommitHebrew": "לפני 10 שעות",
+        "lastCommitHebrew": "לפני 12 שעות",
         "isDirty": true,
         "changedFiles": 1
       },
@@ -182,7 +182,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-22T11:16:48.277Z",
-      "lastActivityHebrew": "אתמול",
+      "lastActivityHebrew": "שלשום",
       "size": "166M",
       "isLive": false,
       "liveUrl": null,
@@ -194,7 +194,7 @@
         "lastCommitRelative": "2 days ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
-        "lastCommitHebrew": "אתמול",
+        "lastCommitHebrew": "שלשום",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -1597,7 +1597,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "425M",
+      "size": "471M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1997,7 +1997,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "522M",
+      "size": "651M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
