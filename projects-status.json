@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T08:03:34.513Z",
+  "lastUpdated": "2026-12-24T11:04:13.559Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 67,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-24T07:23:41.337Z",
-      "lastActivityHebrew": "לפני 39 דקות",
+      "lastActivity": "2026-12-24T10:53:52.502Z",
+      "lastActivityHebrew": "לפני 10 דקות",
       "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
@@ -74,7 +74,7 @@
       ],
       "lastSession": {
         "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
-        "lastActivity": "2026-12-24T07:23:41.337Z",
+        "lastActivity": "2026-12-24T10:53:52.502Z",
         "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
       }
     },
@@ -91,9 +91,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-24T06:50:15.006Z",
+      "lastActivity": "2026-12-24T09:56:35.984Z",
       "lastActivityHebrew": "לפני שעה",
-      "size": "243M",
+      "size": "709M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -109,7 +109,7 @@
       ],
       "lastSession": {
         "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
-        "lastActivity": "2026-12-24T06:50:15.006Z",
+        "lastActivity": "2026-12-24T09:56:35.984Z",
         "summary": "[Request interrupted by user]"
       }
     },
@@ -126,8 +126,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-24T00:46:03.869Z",
-      "lastActivityHebrew": "לפני 7 שעות",
+      "lastActivity": "2026-12-24T09:05:32.795Z",
+      "lastActivityHebrew": "לפני שעה",
       "size": "1.4G",
       "isLive": false,
       "liveUrl": null,
@@ -136,14 +136,18 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "17 hours ago",
-        "lastCommitMessage": "Chapter rail: hold its place while the chapters scroll",
-        "lastCommitDate": "2026-12-23 16:46:05 +0200",
-        "lastCommitHebrew": "לפני 17 שעות",
+        "lastCommitRelative": "10 hours ago",
+        "lastCommitMessage": "Lightbox: hold the page behind an open picture on phones",
+        "lastCommitDate": "2026-12-24 02:45:34 +0200",
+        "lastCommitHebrew": "לפני 10 שעות",
         "isDirty": true,
         "changedFiles": 1
       },
       "recentActions": [
+        {
+          "type": "commit",
+          "text": "Lightbox: hold the page behind an open picture on phones"
+        },
         {
           "type": "commit",
           "text": "Chapter rail: hold its place while the chapters scroll"
@@ -153,10 +157,6 @@
           "text": "Remove the 5 unused g3-chart hero drift images"
         },
         {
-          "type": "commit",
-          "text": "Hero drift: remove the TradersMood chart frame (g3-chart) from every view"
-        },
-        {
           "type": "chat",
           "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
           "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
@@ -164,7 +164,7 @@
       ],
       "lastSession": {
         "sessionId": "36880e34-f5cd-417c-a485-7be349ee8a9e",
-        "lastActivity": "2026-12-24T00:46:03.869Z",
+        "lastActivity": "2026-12-24T09:05:32.795Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/s…"
       }
     },
@@ -1397,7 +1397,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "630M",
+      "size": "631M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1597,7 +1597,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "306M",
+      "size": "425M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1897,7 +1897,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "1.1G",
+      "size": "1.2G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1997,7 +1997,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "330M",
+      "size": "522M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
