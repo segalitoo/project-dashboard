@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T22:40:37.918Z",
+  "lastUpdated": "2026-12-25T06:34:45.827Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 68,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "HTML/CSS/JS",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-24T22:31:52.762Z",
-      "lastActivityHebrew": "לפני 8 דקות",
+      "lastActivity": "2026-12-25T04:52:05.224Z",
+      "lastActivityHebrew": "לפני שעה",
       "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
@@ -73,9 +73,9 @@
         }
       ],
       "lastSession": {
-        "sessionId": "b9015fc0-802e-48b2-8093-277fb2dc4508",
-        "lastActivity": "2026-12-24T22:31:52.762Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/taste-ran\n\n# Taste (Ran)\n\nGeneric work comes from making …"
+        "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
+        "lastActivity": "2026-12-25T04:52:05.224Z",
+        "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
       }
     },
     {
@@ -92,7 +92,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-24T21:49:01.801Z",
-      "lastActivityHebrew": "לפני 51 דקות",
+      "lastActivityHebrew": "לפני 8 שעות",
       "size": "1.0G",
       "isLive": false,
       "liveUrl": null,
@@ -127,7 +127,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-24T09:05:32.795Z",
-      "lastActivityHebrew": "לפני 13 שעות",
+      "lastActivityHebrew": "לפני 21 שעות",
       "size": "1.5G",
       "isLive": false,
       "liveUrl": null,
@@ -136,10 +136,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "22 hours ago",
+        "lastCommitRelative": "30 hours ago",
         "lastCommitMessage": "Lightbox: hold the page behind an open picture on phones",
         "lastCommitDate": "2026-12-24 02:45:34 +0200",
-        "lastCommitHebrew": "לפני 21 שעות",
+        "lastCommitHebrew": "אתמול",
         "isDirty": true,
         "changedFiles": 1
       },
@@ -191,7 +191,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "2 days ago",
+        "lastCommitRelative": "3 days ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
         "lastCommitHebrew": "שלשום",
@@ -834,7 +834,7 @@
       "status": "archive",
       "subStatus": null,
       "lastActivity": "2026-08-27T00:43:42.000Z",
-      "lastActivityHebrew": "לפני 3 חודשים",
+      "lastActivityHebrew": "לפני כחצי שנה",
       "size": "587M",
       "isLive": false,
       "liveUrl": null,
@@ -846,7 +846,7 @@
         "lastCommitRelative": "4 months ago",
         "lastCommitMessage": "Add verified API payloads, executable render helpers, and a free-lane self test",
         "lastCommitDate": "2026-08-27 03:43:42 +0300",
-        "lastCommitHebrew": "לפני 3 חודשים",
+        "lastCommitHebrew": "לפני כחצי שנה",
         "isDirty": true,
         "changedFiles": 2
       },
@@ -1597,7 +1597,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "524M",
+      "size": "541M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -2022,7 +2022,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "732M",
+      "size": "786M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
