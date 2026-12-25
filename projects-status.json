@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T09:35:07.603Z",
+  "lastUpdated": "2026-12-25T12:35:29.281Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 68,
   "counts": {
@@ -44,6 +44,41 @@
       "lastSession": null
     },
     {
+      "name": "3d",
+      "humanName": "3d",
+      "tagline": "Unknown",
+      "longDescription": "פרוייקט ב-Unknown",
+      "nextStep": null,
+      "notes": null,
+      "category": null,
+      "accentColor": "#3d5a3d",
+      "screenshot": null,
+      "stack": "Unknown",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-25T10:07:54.152Z",
+      "lastActivityHebrew": "לפני 2 שעות",
+      "size": "1.3G",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": null,
+      "source": "local",
+      "hasGit": false,
+      "git": null,
+      "recentActions": [
+        {
+          "type": "chat",
+          "text": "[Request interrupted by user]",
+          "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
+        "lastActivity": "2026-12-25T10:07:54.152Z",
+        "summary": "[Request interrupted by user]"
+      }
+    },
+    {
       "name": "page-library",
       "humanName": "page-library",
       "tagline": "HTML/CSS/JS",
@@ -57,7 +92,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-25T04:52:05.224Z",
-      "lastActivityHebrew": "לפני 4 שעות",
+      "lastActivityHebrew": "לפני 7 שעות",
       "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
@@ -76,41 +111,6 @@
         "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
         "lastActivity": "2026-12-25T04:52:05.224Z",
         "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
-      }
-    },
-    {
-      "name": "3d",
-      "humanName": "3d",
-      "tagline": "Unknown",
-      "longDescription": "פרוייקט ב-Unknown",
-      "nextStep": null,
-      "notes": null,
-      "category": null,
-      "accentColor": "#3d5a3d",
-      "screenshot": null,
-      "stack": "Unknown",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-24T21:49:01.801Z",
-      "lastActivityHebrew": "לפני 11 שעות",
-      "size": "1.0G",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": null,
-      "source": "local",
-      "hasGit": false,
-      "git": null,
-      "recentActions": [
-        {
-          "type": "chat",
-          "text": "[Request interrupted by user]",
-          "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
-        "lastActivity": "2026-12-24T21:49:01.801Z",
-        "summary": "[Request interrupted by user]"
       }
     },
     {
@@ -136,7 +136,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "33 hours ago",
+        "lastCommitRelative": "2 days ago",
         "lastCommitMessage": "Lightbox: hold the page behind an open picture on phones",
         "lastCommitDate": "2026-12-24 02:45:34 +0200",
         "lastCommitHebrew": "אתמול",
@@ -182,7 +182,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-22T11:16:48.277Z",
-      "lastActivityHebrew": "שלשום",
+      "lastActivityHebrew": "לפני 3 ימים",
       "size": "166M",
       "isLive": false,
       "liveUrl": null,
@@ -194,7 +194,7 @@
         "lastCommitRelative": "3 days ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
-        "lastCommitHebrew": "שלשום",
+        "lastCommitHebrew": "לפני 3 ימים",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -1922,7 +1922,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "1.5G",
+      "size": "1.6G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
