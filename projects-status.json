@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T18:36:26.512Z",
+  "lastUpdated": "2026-12-25T21:36:50.730Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 68,
   "counts": {
@@ -56,8 +56,8 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-25T10:07:54.152Z",
-      "lastActivityHebrew": "לפני 8 שעות",
+      "lastActivity": "2026-12-25T19:28:11.856Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -74,7 +74,7 @@
       ],
       "lastSession": {
         "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
-        "lastActivity": "2026-12-25T10:07:54.152Z",
+        "lastActivity": "2026-12-25T19:28:11.856Z",
         "summary": "[Request interrupted by user]"
       }
     },
@@ -92,7 +92,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-25T04:52:05.224Z",
-      "lastActivityHebrew": "לפני 13 שעות",
+      "lastActivityHebrew": "לפני 16 שעות",
       "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
@@ -2022,7 +2022,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "806M",
+      "size": "875M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
