@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T10:24:57.958Z",
+  "lastUpdated": "2026-12-26T13:25:21.749Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 68,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-25T19:28:11.856Z",
-      "lastActivityHebrew": "לפני 14 שעות",
+      "lastActivityHebrew": "לפני 17 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -136,7 +136,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "2 days ago",
+        "lastCommitRelative": "3 days ago",
         "lastCommitMessage": "Lightbox: hold the page behind an open picture on phones",
         "lastCommitDate": "2026-12-24 02:45:34 +0200",
         "lastCommitHebrew": "שלשום",
@@ -182,7 +182,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-22T11:16:48.277Z",
-      "lastActivityHebrew": "לפני 3 ימים",
+      "lastActivityHebrew": "לפני 4 ימים",
       "size": "166M",
       "isLive": false,
       "liveUrl": null,
@@ -194,7 +194,7 @@
         "lastCommitRelative": "4 days ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
-        "lastCommitHebrew": "לפני 3 ימים",
+        "lastCommitHebrew": "לפני 4 ימים",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -931,7 +931,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "4 months ago",
+        "lastCommitRelative": "5 months ago",
         "lastCommitMessage": "direction: set the production phase and point ENGINE at the engines reference",
         "lastCommitDate": "2026-08-14 03:53:01 +0300",
         "lastCommitHebrew": "לפני כחצי שנה",
@@ -2022,7 +2022,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "957M",
+      "size": "975M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
