@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T13:25:21.749Z",
+  "lastUpdated": "2026-12-26T16:25:41.755Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 68,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-25T19:28:11.856Z",
-      "lastActivityHebrew": "לפני 17 שעות",
+      "lastActivityHebrew": "לפני 20 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -490,7 +490,7 @@
       "status": "archive",
       "subStatus": null,
       "lastActivity": "2026-09-27T13:50:19.095Z",
-      "lastActivityHebrew": "לפני 2 חודשים",
+      "lastActivityHebrew": "לפני 3 חודשים",
       "size": "215M",
       "isLive": false,
       "liveUrl": null,
@@ -502,7 +502,7 @@
         "lastCommitRelative": "3 months ago",
         "lastCommitMessage": "Cut answer time roughly in half and remove fake offline answers",
         "lastCommitDate": "2026-09-27 16:50:02 +0300",
-        "lastCommitHebrew": "לפני 2 חודשים",
+        "lastCommitHebrew": "לפני 3 חודשים",
         "isDirty": true,
         "changedFiles": 1
       },
@@ -2022,7 +2022,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "975M",
+      "size": "976M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
