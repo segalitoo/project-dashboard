@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T21:36:50.730Z",
+  "lastUpdated": "2026-12-26T00:37:54.648Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 68,
   "counts": {
@@ -57,7 +57,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-25T19:28:11.856Z",
-      "lastActivityHebrew": "לפני 2 שעות",
+      "lastActivityHebrew": "לפני 5 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -92,7 +92,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-25T04:52:05.224Z",
-      "lastActivityHebrew": "לפני 16 שעות",
+      "lastActivityHebrew": "לפני 19 שעות",
       "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
@@ -191,7 +191,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "3 days ago",
+        "lastCommitRelative": "4 days ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
         "lastCommitHebrew": "לפני 3 ימים",
@@ -2022,7 +2022,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "875M",
+      "size": "935M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
