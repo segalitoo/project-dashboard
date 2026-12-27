@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T05:36:36.679Z",
+  "lastUpdated": "2026-12-27T09:40:33.729Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 68,
   "counts": {
@@ -42,6 +42,61 @@
       },
       "recentActions": [],
       "lastSession": null
+    },
+    {
+      "name": "ran-portfolio",
+      "humanName": "פורטפוליו אישי",
+      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
+      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
+      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
+      "notes": null,
+      "category": "Portfolio",
+      "accentColor": "#3a4a6b",
+      "screenshot": null,
+      "stack": "HTML/CSS/JS",
+      "status": "building",
+      "subStatus": null,
+      "lastActivity": "2026-12-26T22:54:54.000Z",
+      "lastActivityHebrew": "לפני 10 שעות",
+      "size": "1.5G",
+      "isLive": false,
+      "liveUrl": null,
+      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
+      "source": "both",
+      "hasGit": true,
+      "git": {
+        "branch": "main",
+        "lastCommitRelative": "11 hours ago",
+        "lastCommitMessage": "Hero: turning the phone back keeps the visitor's place",
+        "lastCommitDate": "2026-12-27 00:54:54 +0200",
+        "lastCommitHebrew": "לפני 10 שעות",
+        "isDirty": true,
+        "changedFiles": 1
+      },
+      "recentActions": [
+        {
+          "type": "commit",
+          "text": "Hero: turning the phone back keeps the visitor's place"
+        },
+        {
+          "type": "commit",
+          "text": "Hero: no error in a window too low for him, and he comes back when there is room"
+        },
+        {
+          "type": "commit",
+          "text": "end.js: tidy the notes; no loading of the way in once he stands"
+        },
+        {
+          "type": "chat",
+          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
+          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
+        }
+      ],
+      "lastSession": {
+        "sessionId": "36880e34-f5cd-417c-a485-7be349ee8a9e",
+        "lastActivity": "2026-12-24T09:05:32.795Z",
+        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/s…"
+      }
     },
     {
       "name": "3d",
@@ -111,61 +166,6 @@
         "sessionId": "f65125d2-7338-4dfc-8f53-fe0aeee1deb3",
         "lastActivity": "2026-12-25T04:52:05.224Z",
         "summary": "<system-reminder>\nLinked sessions now (status, not an instruction): same-stage-reels = local_a2a3b1a2-87da-4d27-9cd6-027…"
-      }
-    },
-    {
-      "name": "ran-portfolio",
-      "humanName": "פורטפוליו אישי",
-      "tagline": "כרטיס ביקור אונליין - אוסף הפרוייקטים והשירותים שלי",
-      "longDescription": "אתר סטטי בעברית שמרכז את הפרוייקטים, ניסיון העבודה ופרטי קשר. מעוצב ידנית ב-HTML/CSS/JS ללא פריימוורק, עם דגש על טון אישי וחם. כולל מעקב אנליטיקס דרך GA4.",
-      "nextStep": "לפרסם את הגרסה האחרונה (יש 8 קבצים שונו)",
-      "notes": null,
-      "category": "Portfolio",
-      "accentColor": "#3a4a6b",
-      "screenshot": null,
-      "stack": "HTML/CSS/JS",
-      "status": "building",
-      "subStatus": null,
-      "lastActivity": "2026-12-24T09:05:32.795Z",
-      "lastActivityHebrew": "שלשום",
-      "size": "1.5G",
-      "isLive": false,
-      "liveUrl": null,
-      "githubUrl": "https://github.com/segalitoo/ran-portfolio",
-      "source": "both",
-      "hasGit": true,
-      "git": {
-        "branch": "main",
-        "lastCommitRelative": "3 days ago",
-        "lastCommitMessage": "Lightbox: hold the page behind an open picture on phones",
-        "lastCommitDate": "2026-12-24 02:45:34 +0200",
-        "lastCommitHebrew": "לפני 3 ימים",
-        "isDirty": true,
-        "changedFiles": 1
-      },
-      "recentActions": [
-        {
-          "type": "commit",
-          "text": "Lightbox: hold the page behind an open picture on phones"
-        },
-        {
-          "type": "commit",
-          "text": "Chapter rail: hold its place while the chapters scroll"
-        },
-        {
-          "type": "commit",
-          "text": "Remove the 5 unused g3-chart hero drift images"
-        },
-        {
-          "type": "chat",
-          "text": "we also dont need the box with background for the images or animation\n\nin need to fill like the image or animation is ju…",
-          "sessionId": "24c0da2a-c87a-495f-8e1e-7ba121901f03"
-        }
-      ],
-      "lastSession": {
-        "sessionId": "36880e34-f5cd-417c-a485-7be349ee8a9e",
-        "lastActivity": "2026-12-24T09:05:32.795Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/plugins/cache/claude-plugins-official/superpowers/7.0.2/skills/s…"
       }
     },
     {
@@ -1772,7 +1772,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "28K",
+      "size": "32K",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -2022,7 +2022,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "979M",
+      "size": "987M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
