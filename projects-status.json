@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T06:43:09.235Z",
+  "lastUpdated": "2026-12-28T08:45:07.505Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 49,
   "counts": {
@@ -122,8 +122,8 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-27T21:58:52.613Z",
-      "lastActivityHebrew": "לפני 8 שעות",
+      "lastActivity": "2026-12-28T07:58:20.184Z",
+      "lastActivityHebrew": "לפני 46 דקות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -134,14 +134,14 @@
       "recentActions": [
         {
           "type": "chat",
-          "text": "https://drive.google.com/drive/folders/1-OgLjASairaC4BXauVNaz1R031f0M_HW\n\nאני רוצה שתסתכל בתיקייה שלי המקומית של קלוד, א…",
-          "sessionId": "6bffc9e0-e03f-4567-8f32-81ce25ad755e"
+          "text": "[Request interrupted by user]",
+          "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24"
         }
       ],
       "lastSession": {
-        "sessionId": "d8a85d88-1c34-4211-8670-ddb3df819281",
-        "lastActivity": "2026-12-27T21:58:52.613Z",
-        "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/hebrew-human\n\n# Hebrew Human\n\nGoal: Hebrew a real Israeli…"
+        "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
+        "lastActivity": "2026-12-28T07:58:20.184Z",
+        "summary": "[Request interrupted by user]"
       }
     },
     {
@@ -167,7 +167,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "32 hours ago",
+        "lastCommitRelative": "34 hours ago",
         "lastCommitMessage": "Hero: turning the phone back keeps the visitor's place",
         "lastCommitDate": "2026-12-27 00:54:54 +0200",
         "lastCommitHebrew": "אתמול",
@@ -308,7 +308,7 @@
       "status": "paused",
       "subStatus": null,
       "lastActivity": "2026-12-14T07:51:15.723Z",
-      "lastActivityHebrew": "השבוע",
+      "lastActivityHebrew": "לפני 2 שבועות",
       "size": "452K",
       "isLive": false,
       "liveUrl": null,
@@ -782,7 +782,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "575M",
+      "size": "672M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -907,7 +907,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "32K",
+      "size": "52K",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
