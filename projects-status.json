@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T08:45:07.505Z",
+  "lastUpdated": "2026-12-28T11:45:23.929Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 49,
   "counts": {
@@ -123,7 +123,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-28T07:58:20.184Z",
-      "lastActivityHebrew": "לפני 46 דקות",
+      "lastActivityHebrew": "לפני 3 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -167,7 +167,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "34 hours ago",
+        "lastCommitRelative": "2 days ago",
         "lastCommitMessage": "Hero: turning the phone back keeps the visitor's place",
         "lastCommitDate": "2026-12-27 00:54:54 +0200",
         "lastCommitHebrew": "אתמול",
@@ -248,7 +248,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-22T11:16:48.277Z",
-      "lastActivityHebrew": "לפני 5 ימים",
+      "lastActivityHebrew": "לפני 6 ימים",
       "size": "166M",
       "isLive": false,
       "liveUrl": null,
@@ -260,7 +260,7 @@
         "lastCommitRelative": "6 days ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
-        "lastCommitHebrew": "לפני 5 ימים",
+        "lastCommitHebrew": "לפני 6 ימים",
         "isDirty": false,
         "changedFiles": 0
       },
@@ -782,7 +782,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "672M",
+      "size": "790M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
