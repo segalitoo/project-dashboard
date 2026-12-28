@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T21:41:28.246Z",
+  "lastUpdated": "2026-12-28T00:41:41.570Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 49,
   "counts": {
@@ -122,8 +122,8 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-27T21:38:50.890Z",
-      "lastActivityHebrew": "לפני 2 דקות",
+      "lastActivity": "2026-12-27T21:58:52.613Z",
+      "lastActivityHebrew": "לפני 2 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -140,7 +140,7 @@
       ],
       "lastSession": {
         "sessionId": "d8a85d88-1c34-4211-8670-ddb3df819281",
-        "lastActivity": "2026-12-27T21:38:50.890Z",
+        "lastActivity": "2026-12-27T21:58:52.613Z",
         "summary": "Base directory for this skill: /Users/rannsegal/.claude/skills/hebrew-human\n\n# Hebrew Human\n\nGoal: Hebrew a real Israeli…"
       }
     },
@@ -158,7 +158,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-26T22:54:54.000Z",
-      "lastActivityHebrew": "לפני 22 שעות",
+      "lastActivityHebrew": "אתמול",
       "size": "1.5G",
       "isLive": false,
       "liveUrl": null,
@@ -167,10 +167,10 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "23 hours ago",
+        "lastCommitRelative": "26 hours ago",
         "lastCommitMessage": "Hero: turning the phone back keeps the visitor's place",
         "lastCommitDate": "2026-12-27 00:54:54 +0200",
-        "lastCommitHebrew": "לפני 22 שעות",
+        "lastCommitHebrew": "אתמול",
         "isDirty": true,
         "changedFiles": 1
       },
@@ -257,7 +257,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "5 days ago",
+        "lastCommitRelative": "6 days ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
         "lastCommitHebrew": "לפני 5 ימים",
@@ -782,7 +782,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "457M",
+      "size": "575M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
