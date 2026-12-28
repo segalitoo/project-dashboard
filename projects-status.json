@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T00:41:41.570Z",
+  "lastUpdated": "2026-12-28T06:43:09.235Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 49,
   "counts": {
@@ -123,7 +123,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-27T21:58:52.613Z",
-      "lastActivityHebrew": "לפני 2 שעות",
+      "lastActivityHebrew": "לפני 8 שעות",
       "size": "1.3G",
       "isLive": false,
       "liveUrl": null,
@@ -167,7 +167,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "26 hours ago",
+        "lastCommitRelative": "32 hours ago",
         "lastCommitMessage": "Hero: turning the phone back keeps the visitor's place",
         "lastCommitDate": "2026-12-27 00:54:54 +0200",
         "lastCommitHebrew": "אתמול",
@@ -213,7 +213,7 @@
       "status": "building",
       "subStatus": null,
       "lastActivity": "2026-12-25T04:52:05.224Z",
-      "lastActivityHebrew": "שלשום",
+      "lastActivityHebrew": "לפני 3 ימים",
       "size": "6.0G",
       "isLive": false,
       "liveUrl": null,
