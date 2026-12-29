@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T19:46:15.186Z",
+  "lastUpdated": "2026-12-29T22:46:30.547Z",
   "lastUpdatedHebrew": "הרגע",
   "projectCount": 53,
   "counts": {
@@ -122,9 +122,9 @@
       "stack": "Unknown",
       "status": "building",
       "subStatus": null,
-      "lastActivity": "2026-12-29T15:25:56.920Z",
-      "lastActivityHebrew": "לפני 4 שעות",
-      "size": "2.2G",
+      "lastActivity": "2026-12-29T22:21:10.205Z",
+      "lastActivityHebrew": "לפני 25 דקות",
+      "size": "2.3G",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -140,7 +140,7 @@
       ],
       "lastSession": {
         "sessionId": "deba85b5-75e3-4a4e-a7fe-d1e615094b24",
-        "lastActivity": "2026-12-29T15:25:56.920Z",
+        "lastActivity": "2026-12-29T22:21:10.205Z",
         "summary": "[Request interrupted by user]"
       }
     },
@@ -257,7 +257,7 @@
       "hasGit": true,
       "git": {
         "branch": "main",
-        "lastCommitRelative": "7 days ago",
+        "lastCommitRelative": "8 days ago",
         "lastCommitMessage": "Widget: show only the forgotten idea, drop streak and week bars",
         "lastCommitDate": "2026-12-22 13:13:54 +0200",
         "lastCommitHebrew": "השבוע",
@@ -782,7 +782,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "785M",
+      "size": "784M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
@@ -1282,7 +1282,7 @@
       "subStatus": null,
       "lastActivity": null,
       "lastActivityHebrew": "",
-      "size": "116M",
+      "size": "114M",
       "isLive": false,
       "liveUrl": null,
       "githubUrl": null,
